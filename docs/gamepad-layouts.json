@@ -1,0 +1,2392 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-28T17:11:44Z",
+  "sources": [
+    "Better xCloud (MIT)",
+    "Gemini API / GitHub Models",
+    "Microsoft Game Pass Catalog"
+  ],
+  "stats": {
+    "total": 138,
+    "community": 0,
+    "ai": 0,
+    "genreAuto": 138
+  },
+  "games": [
+    {
+      "title": "A Game About Digging A Hole™",
+      "keys": [
+        "9nglst31dg26",
+        "a_game_about_digging_a_hole",
+        "a-game-about-digging-a-hole"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NGLST31DG26",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Age of Empires IV: Anniversary Edition",
+      "keys": [
+        "9phh1zwrsz41",
+        "age_of_empires_iv_anniversary_edition",
+        "age-of-empires-iv-anniversary-edition"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9PHH1ZWRSZ41",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Among Us",
+      "keys": [
+        "9ng07qjnk38j",
+        "among_us",
+        "among-us"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NG07QJNK38J",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Aniimo",
+      "keys": [
+        "9pk8phlcqdf6",
+        "aniimo"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9PK8PHLCQDF6",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "ARK: Survival Ascended",
+      "keys": [
+        "9p33vjgvphvp",
+        "ark_survival_ascended",
+        "ark-survival-ascended"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9P33VJGVPHVP",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Asphalt Legends",
+      "keys": [
+        "9nzqpt0mwtd0",
+        "asphalt_legends",
+        "asphalt-legends"
+      ],
+      "source": "genre_auto",
+      "genre": "RACING",
+      "basePreset": "RACING",
+      "productId": "9NZQPT0MWTD0",
+      "scales": {
+        "btn_lt": 1.22,
+        "btn_rt": 1.25,
+        "left_stick": 1.14,
+        "right_stick": 0.85,
+        "dpad": 0.9
+      },
+      "analogSwipeTriggers": true
+    },
+    {
+      "title": "Assassin's Creed Odyssey",
+      "keys": [
+        "bw9twc8l4jcs",
+        "assassin_s_creed_odyssey",
+        "assassin-s-creed-odyssey"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "BW9TWC8L4JCS",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Assassin's Creed Origins",
+      "keys": [
+        "bzgjrjc1fgf3",
+        "assassin_s_creed_origins",
+        "assassin-s-creed-origins"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "BZGJRJC1FGF3",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "ASTRONEER",
+      "keys": [
+        "9nblggh43kzb",
+        "astroneer"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NBLGGH43KZB",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Balatro",
+      "keys": [
+        "9pk087lngjc5",
+        "balatro"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9PK087LNGJC5",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "keys": [
+        "9nd58lqtg09t",
+        "baldur_s_gate_3",
+        "baldur-s-gate-3"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9ND58LQTG09T",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Battlefield 4",
+      "keys": [
+        "bp15sf17lh13",
+        "battlefield_4",
+        "battlefield-4"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BP15SF17LH13",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Battlefield™ 1",
+      "keys": [
+        "bwttw53m5b98",
+        "battlefield_1",
+        "battlefield-1"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BWTTW53M5B98",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Borderlands 3",
+      "keys": [
+        "c34nb0f1b5wq",
+        "borderlands_3",
+        "borderlands-3"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "C34NB0F1B5WQ",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Borderlands®4",
+      "keys": [
+        "9mx6hkf5647g",
+        "borderlands_4",
+        "borderlands-4"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9MX6HKF5647G",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Brawlhalla",
+      "keys": [
+        "c3b1v55cdl0c",
+        "brawlhalla"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "C3B1V55CDL0C",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "Brotato",
+      "keys": [
+        "9p9vnsqk1w3k",
+        "brotato"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9P9VNSQK1W3K",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Buckshot Roulette",
+      "keys": [
+        "9p5b8cpq9s7f",
+        "buckshot_roulette",
+        "buckshot-roulette"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9P5B8CPQ9S7F",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Call of Duty®: Black Ops 6 - Launcher",
+      "keys": [
+        "9p22thr57fv7",
+        "call_of_duty_black_ops_6_-_launcher",
+        "call-of-duty-black-ops-6-launcher"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9P22THR57FV7",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® II",
+      "keys": [
+        "9n872nbw5xg5",
+        "call_of_duty_modern_warfare_ii",
+        "call-of-duty-modern-warfare-ii"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9N872NBW5XG5",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® III",
+      "keys": [
+        "9pmfdkg5f9r7",
+        "call_of_duty_modern_warfare_iii",
+        "call-of-duty-modern-warfare-iii"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9PMFDKG5F9R7",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Car Mechanic Simulator 2021",
+      "keys": [
+        "9nh019zffhtv",
+        "car_mechanic_simulator_2021",
+        "car-mechanic-simulator-2021"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NH019ZFFHTV",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Chained Beasts",
+      "keys": [
+        "9pkzrn4rjrc9",
+        "chained_beasts",
+        "chained-beasts"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "9PKZRN4RJRC9",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "Chivalry 2",
+      "keys": [
+        "9n7cjx93zgwn",
+        "chivalry_2",
+        "chivalry-2"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "9N7CJX93ZGWN",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "Cities: Skylines - Remastered",
+      "keys": [
+        "9mz4gbwx9gnd",
+        "cities_skylines_-_remastered",
+        "cities-skylines-remastered"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9MZ4GBWX9GND",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Clone Drone in the Danger Zone",
+      "keys": [
+        "9nkhkbqjssc3",
+        "clone_drone_in_the_danger_zone",
+        "clone-drone-in-the-danger-zone"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9NKHKBQJSSC3",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "CloverPit",
+      "keys": [
+        "9p8v7hr160b4",
+        "cloverpit"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9P8V7HR160B4",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Construction Simulator",
+      "keys": [
+        "9nlfzvmsq7cc",
+        "construction_simulator",
+        "construction-simulator"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NLFZVMSQ7CC",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "DayZ",
+      "keys": [
+        "bsr9nlhvf1kl",
+        "dayz"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BSR9NLHVF1KL",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Dead Island 2",
+      "keys": [
+        "c3l4j3h7h12r",
+        "dead_island_2",
+        "dead-island-2"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "C3L4J3H7H12R",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Descenders",
+      "keys": [
+        "c37xbx7dcbz0",
+        "descenders"
+      ],
+      "source": "genre_auto",
+      "genre": "SPORTS",
+      "basePreset": "SPORTS",
+      "productId": "C37XBX7DCBZ0",
+      "scales": {
+        "left_stick": 1.14,
+        "abxy": 1.12,
+        "btn_rt": 1.14,
+        "right_stick": 0.88
+      }
+    },
+    {
+      "title": "Disney Dreamlight Valley",
+      "keys": [
+        "9nsf0bgh8d86",
+        "disney_dreamlight_valley",
+        "disney-dreamlight-valley"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NSF0BGH8D86",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "DOOM: The Dark Ages",
+      "keys": [
+        "9ph9x0760b0t",
+        "doom_the_dark_ages",
+        "doom-the-dark-ages"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9PH9X0760B0T",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "EA SPORTS™ College Football 26",
+      "keys": [
+        "9nlks78c4f3z",
+        "ea_sports_college_football_26",
+        "ea-sports-college-football-26"
+      ],
+      "source": "genre_auto",
+      "genre": "SPORTS",
+      "basePreset": "SPORTS",
+      "productId": "9NLKS78C4F3Z",
+      "scales": {
+        "left_stick": 1.14,
+        "abxy": 1.12,
+        "btn_rt": 1.14,
+        "right_stick": 0.88
+      }
+    },
+    {
+      "title": "EA SPORTS™ Madden NFL 26",
+      "keys": [
+        "9nvd16np4j8t",
+        "ea_sports_madden_nfl_26",
+        "ea-sports-madden-nfl-26"
+      ],
+      "source": "genre_auto",
+      "genre": "SPORTS",
+      "basePreset": "SPORTS",
+      "productId": "9NVD16NP4J8T",
+      "scales": {
+        "left_stick": 1.14,
+        "abxy": 1.12,
+        "btn_rt": 1.14,
+        "right_stick": 0.88
+      }
+    },
+    {
+      "title": "EA SPORTS™ PGA TOUR™",
+      "keys": [
+        "9p822xlw9pb8",
+        "ea_sports_pga_tour",
+        "ea-sports-pga-tour"
+      ],
+      "source": "genre_auto",
+      "genre": "SPORTS",
+      "basePreset": "SPORTS",
+      "productId": "9P822XLW9PB8",
+      "scales": {
+        "left_stick": 1.14,
+        "abxy": 1.12,
+        "btn_rt": 1.14,
+        "right_stick": 0.88
+      }
+    },
+    {
+      "title": "Enlisted",
+      "keys": [
+        "9nhkl695m9f2",
+        "enlisted"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9NHKL695M9F2",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Enlisted Xbox One",
+      "keys": [
+        "9pf432cvqbxt",
+        "enlisted_xbox_one",
+        "enlisted-xbox-one"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9PF432CVQBXT",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "F1® 25",
+      "keys": [
+        "9nwpw7f19fs5",
+        "f1_25",
+        "f1-25"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NWPW7F19FS5",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Fallout 3",
+      "keys": [
+        "c29hq887kh4b",
+        "fallout_3",
+        "fallout-3"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "C29HQ887KH4B",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Fallout 4",
+      "keys": [
+        "c3kldkzbhncz",
+        "fallout_4",
+        "fallout-4"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "C3KLDKZBHNCZ",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Fallout 76",
+      "keys": [
+        "bs6wj2l56b10",
+        "fallout_76",
+        "fallout-76"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "BS6WJ2L56B10",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Fallout: New Vegas",
+      "keys": [
+        "bx3jnk07z6qk",
+        "fallout_new_vegas",
+        "fallout-new-vegas"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "BX3JNK07Z6QK",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "FAR CRY PRIMAL",
+      "keys": [
+        "bv6brslfjw3w",
+        "far_cry_primal",
+        "far-cry-primal"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BV6BRSLFJW3W",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Far Cry® 4",
+      "keys": [
+        "c0kj40t9qd86",
+        "far_cry_4",
+        "far-cry-4"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "C0KJ40T9QD86",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Far Cry® 5",
+      "keys": [
+        "br7x7mvbbqkm",
+        "far_cry_5",
+        "far-cry-5"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BR7X7MVBBQKM",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "FARCRY 6",
+      "keys": [
+        "9pbngcvbgml0",
+        "farcry_6",
+        "farcry-6"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9PBNGCVBGML0",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Farming Simulator 25",
+      "keys": [
+        "9nmcdq6rcjkh",
+        "farming_simulator_25",
+        "farming-simulator-25"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NMCDQ6RCJKH",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "keys": [
+        "9nrqvq7zrm7z",
+        "final_fantasy_vii_remake_intergrade",
+        "final-fantasy-vii-remake-intergrade"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NRQVQ7ZRM7Z",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Fortnite",
+      "keys": [
+        "bt5p2x999vh2",
+        "fortnite"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BT5P2X999VH2",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Gang Beasts",
+      "keys": [
+        "bpqzt43fwd49",
+        "gang_beasts",
+        "gang-beasts"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "BPQZT43FWD49",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "Gears 5",
+      "keys": [
+        "c2kdnlt2h7dm",
+        "gears_5",
+        "gears-5"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "C2KDNLT2H7DM",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Gears of War 2",
+      "keys": [
+        "c1sdbnrfxt1d",
+        "gears_of_war_2",
+        "gears-of-war-2"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "C1SDBNRFXT1D",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Gears of War 3",
+      "keys": [
+        "bpkdqssfq9wv",
+        "gears_of_war_3",
+        "gears-of-war-3"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BPKDQSSFQ9WV",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Gears of War 4",
+      "keys": [
+        "9nblggh4pbbm",
+        "gears_of_war_4",
+        "gears-of-war-4"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9NBLGGH4PBBM",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Gears of War: E-Day",
+      "keys": [
+        "9n4pt8hgcdhq",
+        "gears_of_war_e-day",
+        "gears-of-war-e-day"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9N4PT8HGCDHQ",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Genshin Impact",
+      "keys": [
+        "9n7tffrrzcc9",
+        "genshin_impact",
+        "genshin-impact"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9N7TFFRRZCC9",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Goat Simulator 3",
+      "keys": [
+        "9nmb4t25w817",
+        "goat_simulator_3",
+        "goat-simulator-3"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NMB4T25W817",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Golf With Your Friends",
+      "keys": [
+        "9n14g09pwg74",
+        "golf_with_your_friends",
+        "golf-with-your-friends"
+      ],
+      "source": "genre_auto",
+      "genre": "SPORTS",
+      "basePreset": "SPORTS",
+      "productId": "9N14G09PWG74",
+      "scales": {
+        "left_stick": 1.14,
+        "abxy": 1.12,
+        "btn_rt": 1.14,
+        "right_stick": 0.88
+      }
+    },
+    {
+      "title": "Grounded",
+      "keys": [
+        "9pjthrnvh62h",
+        "grounded"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9PJTHRNVH62H",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Grounded 2 (Game Preview)",
+      "keys": [
+        "9p77pg7dk0w2",
+        "grounded_2_game_preview",
+        "grounded-2-game-preview"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9P77PG7DK0W2",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Halo 5: Guardians",
+      "keys": [
+        "brrc2bp0g9p0",
+        "halo_5_guardians",
+        "halo-5-guardians"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BRRC2BP0G9P0",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Halo Infinite",
+      "keys": [
+        "9pp5g1f0c2b6",
+        "halo_infinite",
+        "halo-infinite"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9PP5G1F0C2B6",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Hell Let Loose: Vietnam",
+      "keys": [
+        "9pks8xzc74x5",
+        "hell_let_loose_vietnam",
+        "hell-let-loose-vietnam"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9PKS8XZC74X5",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "High On Life 2",
+      "keys": [
+        "9nf6xpsbttgb",
+        "high_on_life_2",
+        "high-on-life-2"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9NF6XPSBTTGB",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Hogwarts Legacy",
+      "keys": [
+        "9mt5nj5w7b8z",
+        "hogwarts_legacy",
+        "hogwarts-legacy"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9MT5NJ5W7B8Z",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Hogwarts Legacy Xbox One Version",
+      "keys": [
+        "9nk4ntbfww81",
+        "hogwarts_legacy_xbox_one_version",
+        "hogwarts-legacy-xbox-one-version"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NK4NTBFWW81",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "House Flipper",
+      "keys": [
+        "9nbfgkqlmv33",
+        "house_flipper",
+        "house-flipper"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NBFGKQLMV33",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Injustice™ 2",
+      "keys": [
+        "bpkvh4c4xv4n",
+        "injustice_2",
+        "injustice-2"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "BPKVH4C4XV4N",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "Insurgency: Sandstorm",
+      "keys": [
+        "c46ktzb9hk8b",
+        "insurgency_sandstorm",
+        "insurgency-sandstorm"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "C46KTZB9HK8B",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "John Carpenter's Toxic Commando",
+      "keys": [
+        "9mtgcz84m503",
+        "john_carpenter_s_toxic_commando",
+        "john-carpenter-s-toxic-commando"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9MTGCZ84M503",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Jurassic World Evolution 3",
+      "keys": [
+        "9nx7hcwl13z9",
+        "jurassic_world_evolution_3",
+        "jurassic-world-evolution-3"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NX7HCWL13Z9",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Kingdom Come: Deliverance II",
+      "keys": [
+        "9n4w31hsmvvd",
+        "kingdom_come_deliverance_ii",
+        "kingdom-come-deliverance-ii"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9N4W31HSMVVD",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Little Kitty, Big City",
+      "keys": [
+        "9nf5s7mlm8xt",
+        "little_kitty_big_city",
+        "little-kitty-big-city"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NF5S7MLM8XT",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Mass Effect™ Legendary Edition",
+      "keys": [
+        "9pkwht7g60wq",
+        "mass_effect_legendary_edition",
+        "mass-effect-legendary-edition"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9PKWHT7G60WQ",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Maximum Football",
+      "keys": [
+        "9n5ng663bksf",
+        "maximum_football",
+        "maximum-football"
+      ],
+      "source": "genre_auto",
+      "genre": "SPORTS",
+      "basePreset": "SPORTS",
+      "productId": "9N5NG663BKSF",
+      "scales": {
+        "left_stick": 1.14,
+        "abxy": 1.12,
+        "btn_rt": 1.14,
+        "right_stick": 0.88
+      }
+    },
+    {
+      "title": "Minecraft Dungeons",
+      "keys": [
+        "9n8nj74fztg9",
+        "minecraft_dungeons",
+        "minecraft-dungeons"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9N8NJ74FZTG9",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Mortal Kombat 11",
+      "keys": [
+        "btc0l0bw6lwc",
+        "mortal_kombat_11",
+        "mortal-kombat-11"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "BTC0L0BW6LWC",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "Mortal Kombat X",
+      "keys": [
+        "c01z9j8s9bjp",
+        "mortal_kombat_x",
+        "mortal-kombat-x"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "C01Z9J8S9BJP",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "Mortal Kombat™ 1",
+      "keys": [
+        "9n7271qn4sgb",
+        "mortal_kombat_1",
+        "mortal-kombat-1"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "9N7271QN4SGB",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "NBA 2K27 (XBOX Series X|S)",
+      "keys": [
+        "9n3d82tff6c4",
+        "nba_2k27_xbox_series_x_s",
+        "nba-2k27-xbox-series-x-s"
+      ],
+      "source": "genre_auto",
+      "genre": "SPORTS",
+      "basePreset": "SPORTS",
+      "productId": "9N3D82TFF6C4",
+      "scales": {
+        "left_stick": 1.14,
+        "abxy": 1.12,
+        "btn_rt": 1.14,
+        "right_stick": 0.88
+      }
+    },
+    {
+      "title": "Need for Speed™ Heat",
+      "keys": [
+        "brzzlbf5t245",
+        "need_for_speed_heat",
+        "need-for-speed-heat"
+      ],
+      "source": "genre_auto",
+      "genre": "RACING",
+      "basePreset": "RACING",
+      "productId": "BRZZLBF5T245",
+      "scales": {
+        "btn_lt": 1.22,
+        "btn_rt": 1.25,
+        "left_stick": 1.14,
+        "right_stick": 0.85,
+        "dpad": 0.9
+      },
+      "analogSwipeTriggers": true
+    },
+    {
+      "title": "Nickelodeon All-Star Brawl 2",
+      "keys": [
+        "9pn0lc4cnlpt",
+        "nickelodeon_all-star_brawl_2",
+        "nickelodeon-all-star-brawl-2"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "9PN0LC4CNLPT",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "No Man's Sky",
+      "keys": [
+        "bqvqtl3pch05",
+        "no_man_s_sky",
+        "no-man-s-sky"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "BQVQTL3PCH05",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Overcooked! 2",
+      "keys": [
+        "bvjlkdg2tx8h",
+        "overcooked_2",
+        "overcooked-2"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "BVJLKDG2TX8H",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Palworld",
+      "keys": [
+        "9nkv34xdw014",
+        "palworld"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NKV34XDW014",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "PGA TOUR 2K25",
+      "keys": [
+        "9mwj5dwvfvgw",
+        "pga_tour_2k25",
+        "pga-tour-2k25"
+      ],
+      "source": "genre_auto",
+      "genre": "SPORTS",
+      "basePreset": "SPORTS",
+      "productId": "9MWJ5DWVFVGW",
+      "scales": {
+        "left_stick": 1.14,
+        "abxy": 1.12,
+        "btn_rt": 1.14,
+        "right_stick": 0.88
+      }
+    },
+    {
+      "title": "Plants vs. Zombies: Battle for Neighborville™",
+      "keys": [
+        "c4hzc7ljg6px",
+        "plants_vs_zombies_battle_for_neighborville",
+        "plants-vs-zombies-battle-for-neighborville"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "C4HZC7LJG6PX",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Plants vs. Zombies™ Garden Warfare 2",
+      "keys": [
+        "bnrh7brc1d02",
+        "plants_vs_zombies_garden_warfare_2",
+        "plants-vs-zombies-garden-warfare-2"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BNRH7BRC1D02",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Plants vs. Zombies™: Replanted",
+      "keys": [
+        "9pgsdfm3jd85",
+        "plants_vs_zombies_replanted",
+        "plants-vs-zombies-replanted"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9PGSDFM3JD85",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "PowerWash Simulator 2",
+      "keys": [
+        "9p45ggdtfnsm",
+        "powerwash_simulator_2",
+        "powerwash-simulator-2"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9P45GGDTFNSM",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "RESIDENT EVIL 7 biohazard",
+      "keys": [
+        "bvfdtj1xf6cs",
+        "resident_evil_7_biohazard",
+        "resident-evil-7-biohazard"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BVFDTJ1XF6CS",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "RuneScape: Dragonwilds",
+      "keys": [
+        "9p402rwr63h4",
+        "runescape_dragonwilds",
+        "runescape-dragonwilds"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9P402RWR63H4",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Shift At Midnight",
+      "keys": [
+        "9n0wdpmxnhwn",
+        "shift_at_midnight",
+        "shift-at-midnight"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9N0WDPMXNHWN",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Skate 3",
+      "keys": [
+        "bnkdkqxmxrr2",
+        "skate_3",
+        "skate-3"
+      ],
+      "source": "genre_auto",
+      "genre": "SPORTS",
+      "basePreset": "SPORTS",
+      "productId": "BNKDKQXMXRR2",
+      "scales": {
+        "left_stick": 1.14,
+        "abxy": 1.12,
+        "btn_rt": 1.14,
+        "right_stick": 0.88
+      }
+    },
+    {
+      "title": "Sniper Ghost Warrior Contracts 2",
+      "keys": [
+        "9nv8bwgh15gn",
+        "sniper_ghost_warrior_contracts_2",
+        "sniper-ghost-warrior-contracts-2"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9NV8BWGH15GN",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "South Park™: The Fractured but Whole™",
+      "keys": [
+        "c4vlmwjwm7bg",
+        "south_park_the_fractured_but_whole",
+        "south-park-the-fractured-but-whole"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "C4VLMWJWM7BG",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "South Park™: The Stick of Truth ™",
+      "keys": [
+        "c0qdq0kx4hdv",
+        "south_park_the_stick_of_truth",
+        "south-park-the-stick-of-truth"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "C0QDQ0KX4HDV",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "SpongeBob SquarePants™: The Patrick Star Game",
+      "keys": [
+        "9nmf3kxt4p4g",
+        "spongebob_squarepants_the_patrick_star_game",
+        "spongebob-squarepants-the-patrick-star-game"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NMF3KXT4P4G",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "STAR WARS™ Battlefront™ II",
+      "keys": [
+        "c0gwtpd0s8s1",
+        "star_wars_battlefront_ii",
+        "star-wars-battlefront-ii"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "C0GWTPD0S8S1",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Stardew Valley",
+      "keys": [
+        "c3d891z6tnqm",
+        "stardew_valley",
+        "stardew-valley"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "C3D891Z6TNQM",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Starfield",
+      "keys": [
+        "9ncjsxwztp88",
+        "starfield"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NCJSXWZTP88",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Starlit Kart Racing",
+      "keys": [
+        "9pp6rnf7v71t",
+        "starlit_kart_racing",
+        "starlit-kart-racing"
+      ],
+      "source": "genre_auto",
+      "genre": "RACING",
+      "basePreset": "RACING",
+      "productId": "9PP6RNF7V71T",
+      "scales": {
+        "btn_lt": 1.22,
+        "btn_rt": 1.25,
+        "left_stick": 1.14,
+        "right_stick": 0.85,
+        "dpad": 0.9
+      },
+      "analogSwipeTriggers": true
+    },
+    {
+      "title": "State of Decay 2: Juggernaut Edition",
+      "keys": [
+        "9nt4x7p8b9nb",
+        "state_of_decay_2_juggernaut_edition",
+        "state-of-decay-2-juggernaut-edition"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NT4X7P8B9NB",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "STEEP",
+      "keys": [
+        "c350vbggcl6p",
+        "steep"
+      ],
+      "source": "genre_auto",
+      "genre": "SPORTS",
+      "basePreset": "SPORTS",
+      "productId": "C350VBGGCL6P",
+      "scales": {
+        "left_stick": 1.14,
+        "abxy": 1.12,
+        "btn_rt": 1.14,
+        "right_stick": 0.88
+      }
+    },
+    {
+      "title": "Super Mega Baseball™ 4",
+      "keys": [
+        "9n93v5m3tg4n",
+        "super_mega_baseball_4",
+        "super-mega-baseball-4"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9N93V5M3TG4N",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Supermarket Simulator",
+      "keys": [
+        "9nr0gcbsldw4",
+        "supermarket_simulator",
+        "supermarket-simulator"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NR0GCBSLDW4",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "TCG Card Shop Simulator",
+      "keys": [
+        "9p9gx5d8h9dw",
+        "tcg_card_shop_simulator",
+        "tcg-card-shop-simulator"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9P9GX5D8H9DW",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Terraria",
+      "keys": [
+        "btnps60n3114",
+        "terraria"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "BTNPS60N3114",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "The Crew Motorfest - Xbox One",
+      "keys": [
+        "9pb5jn044bhz",
+        "the_crew_motorfest_-_xbox_one",
+        "the-crew-motorfest-xbox-one"
+      ],
+      "source": "genre_auto",
+      "genre": "RACING",
+      "basePreset": "RACING",
+      "productId": "9PB5JN044BHZ",
+      "scales": {
+        "btn_lt": 1.22,
+        "btn_rt": 1.25,
+        "left_stick": 1.14,
+        "right_stick": 0.85,
+        "dpad": 0.9
+      },
+      "analogSwipeTriggers": true
+    },
+    {
+      "title": "The Crew Motorfest - Xbox Series X|S",
+      "keys": [
+        "9ntb0zg811gr",
+        "the_crew_motorfest_-_xbox_series_x_s",
+        "the-crew-motorfest-xbox-series-x-s"
+      ],
+      "source": "genre_auto",
+      "genre": "RACING",
+      "basePreset": "RACING",
+      "productId": "9NTB0ZG811GR",
+      "scales": {
+        "btn_lt": 1.22,
+        "btn_rt": 1.25,
+        "left_stick": 1.14,
+        "right_stick": 0.85,
+        "dpad": 0.9
+      },
+      "analogSwipeTriggers": true
+    },
+    {
+      "title": "The Crew® 2",
+      "keys": [
+        "bv05f8vt7jj4",
+        "the_crew_2",
+        "the-crew-2"
+      ],
+      "source": "genre_auto",
+      "genre": "RACING",
+      "basePreset": "RACING",
+      "productId": "BV05F8VT7JJ4",
+      "scales": {
+        "btn_lt": 1.22,
+        "btn_rt": 1.25,
+        "left_stick": 1.14,
+        "right_stick": 0.85,
+        "dpad": 0.9
+      },
+      "analogSwipeTriggers": true
+    },
+    {
+      "title": "The Elder Scrolls IV: Oblivion Remastered",
+      "keys": [
+        "9nqr437k7pqh",
+        "the_elder_scrolls_iv_oblivion_remastered",
+        "the-elder-scrolls-iv-oblivion-remastered"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NQR437K7PQH",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "The Elder Scrolls V: Skyrim Special Edition",
+      "keys": [
+        "bq1w1t1fc14w",
+        "the_elder_scrolls_v_skyrim_special_edition",
+        "the-elder-scrolls-v-skyrim-special-edition"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "BQ1W1T1FC14W",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "THE FINALS",
+      "keys": [
+        "9pgd71cmds0z",
+        "the_finals",
+        "the-finals"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9PGD71CMDS0Z",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "The First Descendant",
+      "keys": [
+        "9p8fbxkmclwc",
+        "the_first_descendant",
+        "the-first-descendant"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9P8FBXKMCLWC",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "The Witcher 3: Wild Hunt — Remastered",
+      "keys": [
+        "c261457lcnmj",
+        "the_witcher_3_wild_hunt_remastered",
+        "the-witcher-3-wild-hunt-remastered"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "C261457LCNMJ",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "theHunter: Call of the Wild™",
+      "keys": [
+        "bxbjq1932138",
+        "thehunter_call_of_the_wild",
+        "thehunter-call-of-the-wild"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BXBJQ1932138",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Thronefall",
+      "keys": [
+        "9nwwl1cbwfcg",
+        "thronefall"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NWWL1CBWFCG",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "Tom Clancy's Ghost Recon Breakpoint",
+      "keys": [
+        "c3vvnlqq54f8",
+        "tom_clancy_s_ghost_recon_breakpoint",
+        "tom-clancy-s-ghost-recon-breakpoint"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "C3VVNLQQ54F8",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Tom Clancy's Ghost Recon Wildlands",
+      "keys": [
+        "c2n9cs4fs1qr",
+        "tom_clancy_s_ghost_recon_wildlands",
+        "tom-clancy-s-ghost-recon-wildlands"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "C2N9CS4FS1QR",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Tom Clancy’s The Division 2",
+      "keys": [
+        "bvq3v30zxvt5",
+        "tom_clancy_s_the_division_2",
+        "tom-clancy-s-the-division-2"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BVQ3V30ZXVT5",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Totally Accurate Battle Simulator",
+      "keys": [
+        "9pc4rwp34m2d",
+        "totally_accurate_battle_simulator",
+        "totally-accurate-battle-simulator"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "9PC4RWP34M2D",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "Trailmakers",
+      "keys": [
+        "9nsfgm8j6mbj",
+        "trailmakers"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NSFGM8J6MBJ",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "UFC® 5",
+      "keys": [
+        "9nh8k4b707h0",
+        "ufc_5",
+        "ufc-5"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "9NH8K4B707H0",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "Undisputed",
+      "keys": [
+        "9nq6z171xzx8",
+        "undisputed"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "9NQ6Z171XZX8",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "Vampire Survivors",
+      "keys": [
+        "9pd5bm2z8c4l",
+        "vampire_survivors",
+        "vampire-survivors"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9PD5BM2Z8C4L",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "VOID/BREAKER",
+      "keys": [
+        "9n9k5qp9g3gl",
+        "void_breaker",
+        "void-breaker"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9N9K5QP9G3GL",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "War Thunder",
+      "keys": [
+        "bx1dtcbd1hxj",
+        "war_thunder",
+        "war-thunder"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BX1DTCBD1HXJ",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Warhammer 40,000: Darktide",
+      "keys": [
+        "9nt3wc6rkbvq",
+        "warhammer_40_000_darktide",
+        "warhammer-40-000-darktide"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9NT3WC6RKBVQ",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Warhammer 40,000: Space Marine 2",
+      "keys": [
+        "9n9pczwhvp2l",
+        "warhammer_40_000_space_marine_2",
+        "warhammer-40-000-space-marine-2"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9N9PCZWHVP2L",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Watch Dogs®2",
+      "keys": [
+        "bsxlfn5qqzsc",
+        "watch_dogs_2",
+        "watch-dogs-2"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BSXLFN5QQZSC",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Where Winds Meet",
+      "keys": [
+        "9n76qgds5gjr",
+        "where_winds_meet",
+        "where-winds-meet"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "9N76QGDS5GJR",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    },
+    {
+      "title": "Wobbly Life",
+      "keys": [
+        "9ns86bq33spx",
+        "wobbly_life",
+        "wobbly-life"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9NS86BQ33SPX",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "World of Tanks Modern Armor",
+      "keys": [
+        "c57l9gr0hhb7",
+        "world_of_tanks_modern_armor",
+        "world-of-tanks-modern-armor"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "C57L9GR0HHB7",
+      "scales": {
+        "btn_lt": 1.15,
+        "btn_rt": 1.18,
+        "btn_l3": 1.1,
+        "btn_r3": 1.1
+      }
+    },
+    {
+      "title": "Wreckfest",
+      "keys": [
+        "brjnrz9n734v",
+        "wreckfest"
+      ],
+      "source": "genre_auto",
+      "genre": "RACING",
+      "basePreset": "RACING",
+      "productId": "BRJNRZ9N734V",
+      "scales": {
+        "btn_lt": 1.22,
+        "btn_rt": 1.25,
+        "left_stick": 1.14,
+        "right_stick": 0.85,
+        "dpad": 0.9
+      },
+      "analogSwipeTriggers": true
+    },
+    {
+      "title": "Wuthering Waves",
+      "keys": [
+        "9p41gs5w1c6l",
+        "wuthering_waves",
+        "wuthering-waves"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG_STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9P41GS5W1C6L",
+      "scales": {
+        "btn_l3": 0.9,
+        "btn_r3": 0.9
+      }
+    },
+    {
+      "title": "WWE 2K26 Standard Edition",
+      "keys": [
+        "9pgrv33vmsl1",
+        "wwe_2k26_standard_edition",
+        "wwe-2k26-standard-edition"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "9PGRV33VMSL1",
+      "scales": {
+        "dpad": 1.22,
+        "abxy": 1.18,
+        "right_stick": 0.82,
+        "btn_l3": 0.86,
+        "btn_r3": 0.86
+      }
+    }
+  ]
+}
