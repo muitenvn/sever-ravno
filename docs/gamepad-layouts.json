@@ -1,18 +1,132 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-04T04:41:34Z",
+  "updatedAt": "2026-12-04T13:34:33Z",
   "sources": [
     "Better xCloud (MIT)",
     "Gemini API / GitHub Models",
     "Microsoft Game Pass Catalog"
   ],
   "stats": {
-    "total": 139,
+    "total": 181,
     "community": 0,
     "ai": 0,
-    "genreAuto": 139
+    "genreAuto": 181
   },
   "games": [
+    {
+      "title": "7 Days to Die - Console Edition (Game Preview)",
+      "keys": [
+        "9p6dwl7r6ntl",
+        "7_days_to_die_-_console_edition_game_preview",
+        "7-days-to-die-console-edition-game-preview"
+      ],
+      "source": "genre_auto",
+      "genre": "SURVIVAL",
+      "basePreset": "STANDARD",
+      "productId": "9P6DWL7R6NTL",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.02
+        ],
+        "dpad": [
+          0.01,
+          0.03
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.02,
+          -0.05
+        ],
+        "btn_b": [
+          -0.13,
+          -0.14
+        ],
+        "btn_x": [
+          0.1,
+          -0.14
+        ],
+        "btn_y": [
+          -0.01,
+          -0.2
+        ]
+      },
+      "scales": {
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_b": 0.96,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.68,
+        "btn_l3": 0.64,
+        "btn_r3": 0.64
+      },
+      "behaviors": {
+        "btn_lb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
     {
       "title": "A Game About Digging A Hole™",
       "keys": [
@@ -21,7 +135,7 @@
         "a-game-about-digging-a-hole"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NGLST31DG26",
       "offsets": {
@@ -97,7 +211,7 @@
         "age-of-empires-iv-anniversary-edition"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9PHH1ZWRSZ41",
       "offsets": {
@@ -173,7 +287,7 @@
         "among-us"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NG07QJNK38J",
       "offsets": {
@@ -248,7 +362,7 @@
         "aniimo"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9PK8PHLCQDF6",
       "offsets": {
@@ -458,7 +572,7 @@
         "ark-survival-ascended"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9P33VJGVPHVP",
       "offsets": {
@@ -525,6 +639,120 @@
       "toggleButtons": [
         "btn_l3"
       ]
+    },
+    {
+      "title": "ARK: Survival Evolved",
+      "keys": [
+        "bnblc4zgfnkb",
+        "ark_survival_evolved",
+        "ark-survival-evolved"
+      ],
+      "source": "genre_auto",
+      "genre": "SURVIVAL",
+      "basePreset": "STANDARD",
+      "productId": "BNBLC4ZGFNKB",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.02
+        ],
+        "dpad": [
+          0.01,
+          0.03
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.02,
+          -0.05
+        ],
+        "btn_b": [
+          -0.13,
+          -0.14
+        ],
+        "btn_x": [
+          0.1,
+          -0.14
+        ],
+        "btn_y": [
+          -0.01,
+          -0.2
+        ]
+      },
+      "scales": {
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_b": 0.96,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.68,
+        "btn_l3": 0.64,
+        "btn_r3": 0.64
+      },
+      "behaviors": {
+        "btn_lb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "Asphalt Legends",
@@ -610,6 +838,128 @@
       "analogSwipeTriggers": true
     },
     {
+      "title": "Assassin's Creed IV Black Flag",
+      "keys": [
+        "brkmhzx1rcf2",
+        "assassin_s_creed_iv_black_flag",
+        "assassin-s-creed-iv-black-flag"
+      ],
+      "source": "genre_auto",
+      "genre": "ACTION_ADVENTURE",
+      "basePreset": "STANDARD",
+      "productId": "BRKMHZX1RCF2",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.02
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.03,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.1
+        ],
+        "btn_x": [
+          -0.02,
+          -0.16
+        ],
+        "btn_y": [
+          0.02,
+          -0.18
+        ]
+      },
+      "scales": {
+        "left_stick": 1.04,
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.86,
+        "btn_r3": 0.9,
+        "btn_b": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.7,
+        "btn_l3": 0.75,
+        "btn_r3": 0.85
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.12,
+          "heightScale": 0.94
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.86
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "Assassin's Creed Odyssey",
       "keys": [
         "bw9twc8l4jcs",
@@ -617,7 +967,7 @@
         "assassin-s-creed-odyssey"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "BW9TWC8L4JCS",
       "offsets": {
@@ -693,7 +1043,7 @@
         "assassin-s-creed-origins"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "BZGJRJC1FGF3",
       "offsets": {
@@ -762,13 +1112,379 @@
       ]
     },
     {
+      "title": "Assassin's Creed Shadows",
+      "keys": [
+        "9p42lwgmc7k4",
+        "assassin_s_creed_shadows",
+        "assassin-s-creed-shadows"
+      ],
+      "source": "genre_auto",
+      "genre": "ACTION_ADVENTURE",
+      "basePreset": "STANDARD",
+      "productId": "9P42LWGMC7K4",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.02
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.03,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.1
+        ],
+        "btn_x": [
+          -0.02,
+          -0.16
+        ],
+        "btn_y": [
+          0.02,
+          -0.18
+        ]
+      },
+      "scales": {
+        "left_stick": 1.04,
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.86,
+        "btn_r3": 0.9,
+        "btn_b": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.7,
+        "btn_l3": 0.75,
+        "btn_r3": 0.85
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.12,
+          "heightScale": 0.94
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.86
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "Assassin's Creed Unity",
+      "keys": [
+        "brqh27c9rgxs",
+        "assassin_s_creed_unity",
+        "assassin-s-creed-unity"
+      ],
+      "source": "genre_auto",
+      "genre": "ACTION_ADVENTURE",
+      "basePreset": "STANDARD",
+      "productId": "BRQH27C9RGXS",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.02
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.03,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.1
+        ],
+        "btn_x": [
+          -0.02,
+          -0.16
+        ],
+        "btn_y": [
+          0.02,
+          -0.18
+        ]
+      },
+      "scales": {
+        "left_stick": 1.04,
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.86,
+        "btn_r3": 0.9,
+        "btn_b": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.7,
+        "btn_l3": 0.75,
+        "btn_r3": 0.85
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.12,
+          "heightScale": 0.94
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.86
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "Assassin's Creed Valhalla",
+      "keys": [
+        "9p4njfh17mrt",
+        "assassin_s_creed_valhalla",
+        "assassin-s-creed-valhalla"
+      ],
+      "source": "genre_auto",
+      "genre": "ACTION_ADVENTURE",
+      "basePreset": "STANDARD",
+      "productId": "9P4NJFH17MRT",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.02
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.03,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.1
+        ],
+        "btn_x": [
+          -0.02,
+          -0.16
+        ],
+        "btn_y": [
+          0.02,
+          -0.18
+        ]
+      },
+      "scales": {
+        "left_stick": 1.04,
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.86,
+        "btn_r3": 0.9,
+        "btn_b": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.7,
+        "btn_l3": 0.75,
+        "btn_r3": 0.85
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.12,
+          "heightScale": 0.94
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.86
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "ASTRONEER",
       "keys": [
         "9nblggh43kzb",
         "astroneer"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NBLGGH43KZB",
       "offsets": {
@@ -843,7 +1559,7 @@
         "balatro"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9PK087LNGJC5",
       "offsets": {
@@ -919,7 +1635,7 @@
         "baldur-s-gate-3"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9ND58LQTG09T",
       "offsets": {
@@ -986,6 +1702,128 @@
       "toggleButtons": [
         "btn_l3"
       ]
+    },
+    {
+      "title": "Batman™: Arkham Knight",
+      "keys": [
+        "bslx1rnxr6h7",
+        "batman_arkham_knight",
+        "batman-arkham-knight"
+      ],
+      "source": "genre_auto",
+      "genre": "ACTION_ADVENTURE",
+      "basePreset": "STANDARD",
+      "productId": "BSLX1RNXR6H7",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.02
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.03,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.1
+        ],
+        "btn_x": [
+          -0.02,
+          -0.16
+        ],
+        "btn_y": [
+          0.02,
+          -0.18
+        ]
+      },
+      "scales": {
+        "left_stick": 1.04,
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.86,
+        "btn_r3": 0.9,
+        "btn_b": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.7,
+        "btn_l3": 0.75,
+        "btn_r3": 0.85
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.12,
+          "heightScale": 0.94
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.86
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "Battlefield 4",
@@ -2008,7 +2846,7 @@
         "car-mechanic-simulator-2021"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NH019ZFFHTV",
       "offsets": {
@@ -2296,7 +3134,7 @@
         "cities-skylines-remastered"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9MZ4GBWX9GND",
       "offsets": {
@@ -2472,7 +3310,7 @@
         "cloverpit"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9P8V7HR160B4",
       "offsets": {
@@ -2548,7 +3386,7 @@
         "construction-simulator"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NLFZVMSQ7CC",
       "offsets": {
@@ -2615,6 +3453,360 @@
       "toggleButtons": [
         "btn_l3"
       ]
+    },
+    {
+      "title": "Crash Bandicoot™ N. Sane Trilogy",
+      "keys": [
+        "c27xpr5xdmft",
+        "crash_bandicoot_n_sane_trilogy",
+        "crash-bandicoot-n-sane-trilogy"
+      ],
+      "source": "genre_auto",
+      "genre": "PLATFORMER",
+      "basePreset": "STANDARD",
+      "productId": "C27XPR5XDMFT",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.04
+        ],
+        "dpad": [
+          0.02,
+          -0.03
+        ],
+        "right_stick": [
+          -0.13,
+          0.04
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.03,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.0,
+          0.33
+        ],
+        "btn_rb": [
+          -0.04,
+          0.31
+        ],
+        "btn_r3": [
+          -0.05,
+          0.43
+        ],
+        "btn_x": [
+          -0.06,
+          0.02
+        ],
+        "btn_a": [
+          0.0,
+          -0.05
+        ],
+        "btn_y": [
+          -0.09,
+          -0.08
+        ],
+        "btn_b": [
+          -0.02,
+          -0.15
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "dpad": 1.06,
+        "right_stick": 0.68,
+        "btn_lt": 0.94,
+        "btn_lb": 0.94,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76,
+        "btn_a": 1.06,
+        "btn_x": 1.04,
+        "btn_b": 0.96,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "right_stick": 0.44,
+        "btn_l3": 0.48,
+        "btn_r3": 0.48
+      },
+      "behaviors": {
+        "btn_a": {
+          "widthScale": 1.22,
+          "heightScale": 0.96
+        },
+        "btn_x": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_rb": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.88
+        },
+        "btn_lb": {
+          "heightScale": 0.86
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "Cuphead",
+      "keys": [
+        "9njrx71m5x9p",
+        "cuphead"
+      ],
+      "source": "genre_auto",
+      "genre": "PLATFORMER",
+      "basePreset": "STANDARD",
+      "productId": "9NJRX71M5X9P",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.04
+        ],
+        "dpad": [
+          0.02,
+          -0.03
+        ],
+        "right_stick": [
+          -0.13,
+          0.04
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.03,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.0,
+          0.33
+        ],
+        "btn_rb": [
+          -0.04,
+          0.31
+        ],
+        "btn_r3": [
+          -0.05,
+          0.43
+        ],
+        "btn_x": [
+          -0.06,
+          0.02
+        ],
+        "btn_a": [
+          0.0,
+          -0.05
+        ],
+        "btn_y": [
+          -0.09,
+          -0.08
+        ],
+        "btn_b": [
+          -0.02,
+          -0.15
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "dpad": 1.06,
+        "right_stick": 0.68,
+        "btn_lt": 0.94,
+        "btn_lb": 0.94,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76,
+        "btn_a": 1.06,
+        "btn_x": 1.04,
+        "btn_b": 0.96,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "right_stick": 0.44,
+        "btn_l3": 0.48,
+        "btn_r3": 0.48
+      },
+      "behaviors": {
+        "btn_a": {
+          "widthScale": 1.22,
+          "heightScale": 0.96
+        },
+        "btn_x": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_rb": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.88
+        },
+        "btn_lb": {
+          "heightScale": 0.86
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "keys": [
+        "bx3m8l83bbrw",
+        "cyberpunk_2077",
+        "cyberpunk-2077"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG",
+      "basePreset": "COMPACT",
+      "productId": "BX3M8L83BBRW",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.01
+        ],
+        "dpad": [
+          0.01,
+          -0.02
+        ],
+        "right_stick": [
+          -0.07,
+          0.01
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.04,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.44
+        ],
+        "btn_rt": [
+          0.0,
+          0.24
+        ],
+        "btn_rb": [
+          -0.04,
+          0.24
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.0,
+          -0.04
+        ],
+        "btn_x": [
+          -0.03,
+          -0.08
+        ],
+        "btn_y": [
+          -0.05,
+          -0.15
+        ],
+        "btn_b": [
+          -0.01,
+          -0.13
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "right_stick": 0.94,
+        "dpad": 0.96,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_a": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.92,
+        "btn_l3": 0.6,
+        "btn_r3": 0.6
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_rt": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.16,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.16,
+          "heightScale": 0.88
+        },
+        "btn_l3": {
+          "heightScale": 0.82
+        },
+        "btn_r3": {
+          "heightScale": 0.82
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "DayZ",
@@ -2717,6 +3909,127 @@
       ]
     },
     {
+      "title": "Dead by Daylight",
+      "keys": [
+        "c0n22p73qz60",
+        "dead_by_daylight",
+        "dead-by-daylight"
+      ],
+      "source": "genre_auto",
+      "genre": "HORROR_STEALTH",
+      "basePreset": "STANDARD",
+      "productId": "C0N22P73QZ60",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.02
+        ],
+        "dpad": [
+          0.01,
+          0.04
+        ],
+        "right_stick": [
+          -0.05,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.01,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.11
+        ],
+        "btn_x": [
+          -0.01,
+          -0.23
+        ],
+        "btn_y": [
+          0.04,
+          -0.18
+        ]
+      },
+      "scales": {
+        "right_stick": 1.04,
+        "dpad": 0.82,
+        "btn_lt": 1.04,
+        "btn_rt": 1.06,
+        "btn_lb": 0.94,
+        "btn_rb": 0.94,
+        "btn_l3": 0.84,
+        "btn_r3": 0.86,
+        "btn_x": 0.96,
+        "btn_y": 0.92
+      },
+      "opacities": {
+        "dpad": 0.55,
+        "btn_l3": 0.55,
+        "btn_r3": 0.55,
+        "btn_lb": 0.68,
+        "btn_rb": 0.68,
+        "btn_view": 0.58,
+        "btn_menu": 0.58
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.22,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_a": {
+          "widthScale": 1.12,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "Dead Island 2",
       "keys": [
         "c3l4j3h7h12r",
@@ -2724,7 +4037,7 @@
         "dead-island-2"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "C3L4J3H7H12R",
       "offsets": {
@@ -2879,7 +4192,7 @@
         "disney-dreamlight-valley"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NSF0BGH8D86",
       "offsets": {
@@ -3497,7 +4810,7 @@
         "f1-25"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NWPW7F19FS5",
       "offsets": {
@@ -3573,7 +4886,7 @@
         "fallout-3"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "C29HQ887KH4B",
       "offsets": {
@@ -3649,7 +4962,7 @@
         "fallout-4"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "C3KLDKZBHNCZ",
       "offsets": {
@@ -3725,7 +5038,7 @@
         "fallout-76"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "BS6WJ2L56B10",
       "offsets": {
@@ -3801,7 +5114,7 @@
         "fallout-new-vegas"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "BX3JNK07Z6QK",
       "offsets": {
@@ -4274,6 +5587,138 @@
       ]
     },
     {
+      "title": "Farming Simulator 22",
+      "keys": [
+        "9p6srw1hvw9k",
+        "farming_simulator_22",
+        "farming-simulator-22"
+      ],
+      "source": "genre_auto",
+      "genre": "SIMULATION",
+      "basePreset": "COMPACT",
+      "productId": "9P6SRW1HVW9K",
+      "offsets": {
+        "left_stick": [
+          0.02,
+          0.01
+        ],
+        "dpad": [
+          0.02,
+          0.03
+        ],
+        "right_stick": [
+          -0.05,
+          0.01
+        ],
+        "btn_lt": [
+          -0.02,
+          0.34
+        ],
+        "btn_lb": [
+          0.02,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.02,
+          0.3
+        ],
+        "btn_rb": [
+          -0.02,
+          0.29
+        ],
+        "btn_r3": [
+          -0.04,
+          0.42
+        ],
+        "btn_x": [
+          0.0,
+          -0.12
+        ],
+        "btn_y": [
+          0.04,
+          0.0
+        ],
+        "btn_a": [
+          -0.06,
+          -0.04
+        ],
+        "btn_b": [
+          -0.02,
+          0.08
+        ]
+      },
+      "scales": {
+        "left_stick": 0.92,
+        "right_stick": 0.92,
+        "dpad": 0.88,
+        "btn_l3": 0.9,
+        "btn_r3": 0.9,
+        "btn_a": 0.96,
+        "btn_b": 0.96,
+        "btn_x": 0.94,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "dpad": 0.76,
+        "btn_lt": 0.82,
+        "btn_rt": 0.82,
+        "btn_lb": 0.82,
+        "btn_rb": 0.82,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76
+      },
+      "behaviors": {
+        "btn_lt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_rt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_lb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_rb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_l3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_a": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_b": {
+          "widthScale": 1.08,
+          "heightScale": 0.9
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        }
+      },
+      "analogSwipeTriggers": true,
+      "abxySplit": true
+    },
+    {
       "title": "Farming Simulator 25",
       "keys": [
         "9nmcdq6rcjkh",
@@ -4281,7 +5726,7 @@
         "farming-simulator-25"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NMCDQ6RCJKH",
       "offsets": {
@@ -4357,7 +5802,7 @@
         "final-fantasy-vii-remake-intergrade"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NRQVQ7ZRM7Z",
       "offsets": {
@@ -5144,7 +6589,7 @@
         "genshin-impact"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9N7TFFRRZCC9",
       "offsets": {
@@ -5213,6 +6658,138 @@
       ]
     },
     {
+      "title": "Goat Simulator",
+      "keys": [
+        "bv0nm309k1tl",
+        "goat_simulator",
+        "goat-simulator"
+      ],
+      "source": "genre_auto",
+      "genre": "SIMULATION",
+      "basePreset": "COMPACT",
+      "productId": "BV0NM309K1TL",
+      "offsets": {
+        "left_stick": [
+          0.02,
+          0.01
+        ],
+        "dpad": [
+          0.02,
+          0.03
+        ],
+        "right_stick": [
+          -0.05,
+          0.01
+        ],
+        "btn_lt": [
+          -0.02,
+          0.34
+        ],
+        "btn_lb": [
+          0.02,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.02,
+          0.3
+        ],
+        "btn_rb": [
+          -0.02,
+          0.29
+        ],
+        "btn_r3": [
+          -0.04,
+          0.42
+        ],
+        "btn_x": [
+          0.0,
+          -0.12
+        ],
+        "btn_y": [
+          0.04,
+          0.0
+        ],
+        "btn_a": [
+          -0.06,
+          -0.04
+        ],
+        "btn_b": [
+          -0.02,
+          0.08
+        ]
+      },
+      "scales": {
+        "left_stick": 0.92,
+        "right_stick": 0.92,
+        "dpad": 0.88,
+        "btn_l3": 0.9,
+        "btn_r3": 0.9,
+        "btn_a": 0.96,
+        "btn_b": 0.96,
+        "btn_x": 0.94,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "dpad": 0.76,
+        "btn_lt": 0.82,
+        "btn_rt": 0.82,
+        "btn_lb": 0.82,
+        "btn_rb": 0.82,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76
+      },
+      "behaviors": {
+        "btn_lt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_rt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_lb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_rb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_l3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_a": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_b": {
+          "widthScale": 1.08,
+          "heightScale": 0.9
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        }
+      },
+      "analogSwipeTriggers": true,
+      "abxySplit": true
+    },
+    {
       "title": "Goat Simulator 3",
       "keys": [
         "9nmb4t25w817",
@@ -5220,7 +6797,7 @@
         "goat-simulator-3"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NMB4T25W817",
       "offsets": {
@@ -5287,6 +6864,138 @@
       "toggleButtons": [
         "btn_l3"
       ]
+    },
+    {
+      "title": "Goat Simulator 3: Xbox One Edition",
+      "keys": [
+        "9nl3468nrpbg",
+        "goat_simulator_3_xbox_one_edition",
+        "goat-simulator-3-xbox-one-edition"
+      ],
+      "source": "genre_auto",
+      "genre": "SIMULATION",
+      "basePreset": "COMPACT",
+      "productId": "9NL3468NRPBG",
+      "offsets": {
+        "left_stick": [
+          0.02,
+          0.01
+        ],
+        "dpad": [
+          0.02,
+          0.03
+        ],
+        "right_stick": [
+          -0.05,
+          0.01
+        ],
+        "btn_lt": [
+          -0.02,
+          0.34
+        ],
+        "btn_lb": [
+          0.02,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.02,
+          0.3
+        ],
+        "btn_rb": [
+          -0.02,
+          0.29
+        ],
+        "btn_r3": [
+          -0.04,
+          0.42
+        ],
+        "btn_x": [
+          0.0,
+          -0.12
+        ],
+        "btn_y": [
+          0.04,
+          0.0
+        ],
+        "btn_a": [
+          -0.06,
+          -0.04
+        ],
+        "btn_b": [
+          -0.02,
+          0.08
+        ]
+      },
+      "scales": {
+        "left_stick": 0.92,
+        "right_stick": 0.92,
+        "dpad": 0.88,
+        "btn_l3": 0.9,
+        "btn_r3": 0.9,
+        "btn_a": 0.96,
+        "btn_b": 0.96,
+        "btn_x": 0.94,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "dpad": 0.76,
+        "btn_lt": 0.82,
+        "btn_rt": 0.82,
+        "btn_lb": 0.82,
+        "btn_rb": 0.82,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76
+      },
+      "behaviors": {
+        "btn_lt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_rt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_lb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_rb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_l3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_a": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_b": {
+          "widthScale": 1.08,
+          "heightScale": 0.9
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        }
+      },
+      "analogSwipeTriggers": true,
+      "abxySplit": true
     },
     {
       "title": "Golf With Your Friends",
@@ -5375,7 +7084,7 @@
         "grounded"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9PJTHRNVH62H",
       "offsets": {
@@ -5451,7 +7160,7 @@
         "grounded-2-game-preview"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9P77PG7DK0W2",
       "offsets": {
@@ -5964,7 +7673,7 @@
         "hogwarts-legacy"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9MT5NJ5W7B8Z",
       "offsets": {
@@ -6040,7 +7749,7 @@
         "hogwarts-legacy-xbox-one-version"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NK4NTBFWW81",
       "offsets": {
@@ -6109,6 +7818,240 @@
       ]
     },
     {
+      "title": "Hollow Knight: Silksong",
+      "keys": [
+        "9n116v0599hb",
+        "hollow_knight_silksong",
+        "hollow-knight-silksong"
+      ],
+      "source": "genre_auto",
+      "genre": "PLATFORMER",
+      "basePreset": "STANDARD",
+      "productId": "9N116V0599HB",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.04
+        ],
+        "dpad": [
+          0.02,
+          -0.03
+        ],
+        "right_stick": [
+          -0.13,
+          0.04
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.03,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.0,
+          0.33
+        ],
+        "btn_rb": [
+          -0.04,
+          0.31
+        ],
+        "btn_r3": [
+          -0.05,
+          0.43
+        ],
+        "btn_x": [
+          -0.06,
+          0.02
+        ],
+        "btn_a": [
+          0.0,
+          -0.05
+        ],
+        "btn_y": [
+          -0.09,
+          -0.08
+        ],
+        "btn_b": [
+          -0.02,
+          -0.15
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "dpad": 1.06,
+        "right_stick": 0.68,
+        "btn_lt": 0.94,
+        "btn_lb": 0.94,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76,
+        "btn_a": 1.06,
+        "btn_x": 1.04,
+        "btn_b": 0.96,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "right_stick": 0.44,
+        "btn_l3": 0.48,
+        "btn_r3": 0.48
+      },
+      "behaviors": {
+        "btn_a": {
+          "widthScale": 1.22,
+          "heightScale": 0.96
+        },
+        "btn_x": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_rb": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.88
+        },
+        "btn_lb": {
+          "heightScale": 0.86
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "Hollow Knight: Voidheart Edition",
+      "keys": [
+        "9mw9469v91lm",
+        "hollow_knight_voidheart_edition",
+        "hollow-knight-voidheart-edition"
+      ],
+      "source": "genre_auto",
+      "genre": "PLATFORMER",
+      "basePreset": "STANDARD",
+      "productId": "9MW9469V91LM",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.04
+        ],
+        "dpad": [
+          0.02,
+          -0.03
+        ],
+        "right_stick": [
+          -0.13,
+          0.04
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.03,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.0,
+          0.33
+        ],
+        "btn_rb": [
+          -0.04,
+          0.31
+        ],
+        "btn_r3": [
+          -0.05,
+          0.43
+        ],
+        "btn_x": [
+          -0.06,
+          0.02
+        ],
+        "btn_a": [
+          0.0,
+          -0.05
+        ],
+        "btn_y": [
+          -0.09,
+          -0.08
+        ],
+        "btn_b": [
+          -0.02,
+          -0.15
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "dpad": 1.06,
+        "right_stick": 0.68,
+        "btn_lt": 0.94,
+        "btn_lb": 0.94,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76,
+        "btn_a": 1.06,
+        "btn_x": 1.04,
+        "btn_b": 0.96,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "right_stick": 0.44,
+        "btn_l3": 0.48,
+        "btn_r3": 0.48
+      },
+      "behaviors": {
+        "btn_a": {
+          "widthScale": 1.22,
+          "heightScale": 0.96
+        },
+        "btn_x": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_rb": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.88
+        },
+        "btn_lb": {
+          "heightScale": 0.86
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "House Flipper",
       "keys": [
         "9nbfgkqlmv33",
@@ -6116,7 +8059,7 @@
         "house-flipper"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NBFGKQLMV33",
       "offsets": {
@@ -6183,6 +8126,123 @@
       "toggleButtons": [
         "btn_l3"
       ]
+    },
+    {
+      "title": "Human Fall Flat",
+      "keys": [
+        "bsmzh25v6v46",
+        "human_fall_flat",
+        "human-fall-flat"
+      ],
+      "source": "genre_auto",
+      "genre": "PLATFORMER",
+      "basePreset": "STANDARD",
+      "productId": "BSMZH25V6V46",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.04
+        ],
+        "dpad": [
+          0.02,
+          -0.03
+        ],
+        "right_stick": [
+          -0.13,
+          0.04
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.03,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.0,
+          0.33
+        ],
+        "btn_rb": [
+          -0.04,
+          0.31
+        ],
+        "btn_r3": [
+          -0.05,
+          0.43
+        ],
+        "btn_x": [
+          -0.06,
+          0.02
+        ],
+        "btn_a": [
+          0.0,
+          -0.05
+        ],
+        "btn_y": [
+          -0.09,
+          -0.08
+        ],
+        "btn_b": [
+          -0.02,
+          -0.15
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "dpad": 1.06,
+        "right_stick": 0.68,
+        "btn_lt": 0.94,
+        "btn_lb": 0.94,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76,
+        "btn_a": 1.06,
+        "btn_x": 1.04,
+        "btn_b": 0.96,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "right_stick": 0.44,
+        "btn_l3": 0.48,
+        "btn_r3": 0.48
+      },
+      "behaviors": {
+        "btn_a": {
+          "widthScale": 1.22,
+          "heightScale": 0.96
+        },
+        "btn_x": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_rb": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.88
+        },
+        "btn_lb": {
+          "heightScale": 0.86
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "Injustice™ 2",
@@ -6500,7 +8560,7 @@
         "jurassic-world-evolution-3"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NX7HCWL13Z9",
       "offsets": {
@@ -6576,7 +8636,7 @@
         "kingdom-come-deliverance-ii"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9N4W31HSMVVD",
       "offsets": {
@@ -6645,6 +8705,481 @@
       ]
     },
     {
+      "title": "LEGO Marvel Super Heroes",
+      "keys": [
+        "bzgz3g053nth",
+        "lego_marvel_super_heroes",
+        "lego-marvel-super-heroes"
+      ],
+      "source": "genre_auto",
+      "genre": "PLATFORMER",
+      "basePreset": "STANDARD",
+      "productId": "BZGZ3G053NTH",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.04
+        ],
+        "dpad": [
+          0.02,
+          -0.03
+        ],
+        "right_stick": [
+          -0.13,
+          0.04
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.03,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.0,
+          0.33
+        ],
+        "btn_rb": [
+          -0.04,
+          0.31
+        ],
+        "btn_r3": [
+          -0.05,
+          0.43
+        ],
+        "btn_x": [
+          -0.06,
+          0.02
+        ],
+        "btn_a": [
+          0.0,
+          -0.05
+        ],
+        "btn_y": [
+          -0.09,
+          -0.08
+        ],
+        "btn_b": [
+          -0.02,
+          -0.15
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "dpad": 1.06,
+        "right_stick": 0.68,
+        "btn_lt": 0.94,
+        "btn_lb": 0.94,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76,
+        "btn_a": 1.06,
+        "btn_x": 1.04,
+        "btn_b": 0.96,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "right_stick": 0.44,
+        "btn_l3": 0.48,
+        "btn_r3": 0.48
+      },
+      "behaviors": {
+        "btn_a": {
+          "widthScale": 1.22,
+          "heightScale": 0.96
+        },
+        "btn_x": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_rb": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.88
+        },
+        "btn_lb": {
+          "heightScale": 0.86
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "LEGO® Batman™: Legacy of the Dark Knight",
+      "keys": [
+        "9pfkp8z66g1j",
+        "lego_batman_legacy_of_the_dark_knight",
+        "lego-batman-legacy-of-the-dark-knight"
+      ],
+      "source": "genre_auto",
+      "genre": "SURVIVAL",
+      "basePreset": "STANDARD",
+      "productId": "9PFKP8Z66G1J",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.02
+        ],
+        "dpad": [
+          0.01,
+          0.03
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.02,
+          -0.05
+        ],
+        "btn_b": [
+          -0.13,
+          -0.14
+        ],
+        "btn_x": [
+          0.1,
+          -0.14
+        ],
+        "btn_y": [
+          -0.01,
+          -0.2
+        ]
+      },
+      "scales": {
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_b": 0.96,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.68,
+        "btn_l3": 0.64,
+        "btn_r3": 0.64
+      },
+      "behaviors": {
+        "btn_lb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "LEGO® Marvel Super Heroes 2",
+      "keys": [
+        "c0g91v37489h",
+        "lego_marvel_super_heroes_2",
+        "lego-marvel-super-heroes-2"
+      ],
+      "source": "genre_auto",
+      "genre": "ACTION_ADVENTURE",
+      "basePreset": "STANDARD",
+      "productId": "C0G91V37489H",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.02
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.03,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.1
+        ],
+        "btn_x": [
+          -0.02,
+          -0.16
+        ],
+        "btn_y": [
+          0.02,
+          -0.18
+        ]
+      },
+      "scales": {
+        "left_stick": 1.04,
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.86,
+        "btn_r3": 0.9,
+        "btn_b": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.7,
+        "btn_l3": 0.75,
+        "btn_r3": 0.85
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.12,
+          "heightScale": 0.94
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.86
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "LEGO® Marvel's Avengers",
+      "keys": [
+        "brw7flnq19pk",
+        "lego_marvel_s_avengers",
+        "lego-marvel-s-avengers"
+      ],
+      "source": "genre_auto",
+      "genre": "ACTION_ADVENTURE",
+      "basePreset": "STANDARD",
+      "productId": "BRW7FLNQ19PK",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.02
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.03,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.1
+        ],
+        "btn_x": [
+          -0.02,
+          -0.16
+        ],
+        "btn_y": [
+          0.02,
+          -0.18
+        ]
+      },
+      "scales": {
+        "left_stick": 1.04,
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.86,
+        "btn_r3": 0.9,
+        "btn_b": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.7,
+        "btn_l3": 0.75,
+        "btn_r3": 0.85
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.12,
+          "heightScale": 0.94
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.86
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "Little Kitty, Big City",
       "keys": [
         "9nf5s7mlm8xt",
@@ -6652,7 +9187,7 @@
         "little-kitty-big-city"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NF5S7MLM8XT",
       "offsets": {
@@ -6721,6 +9256,128 @@
       ]
     },
     {
+      "title": "Marvel Rivals",
+      "keys": [
+        "9n8pmw7qmd3d",
+        "marvel_rivals",
+        "marvel-rivals"
+      ],
+      "source": "genre_auto",
+      "genre": "ACTION_ADVENTURE",
+      "basePreset": "STANDARD",
+      "productId": "9N8PMW7QMD3D",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.02
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.03,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.1
+        ],
+        "btn_x": [
+          -0.02,
+          -0.16
+        ],
+        "btn_y": [
+          0.02,
+          -0.18
+        ]
+      },
+      "scales": {
+        "left_stick": 1.04,
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.86,
+        "btn_r3": 0.9,
+        "btn_b": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.7,
+        "btn_l3": 0.75,
+        "btn_r3": 0.85
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.12,
+          "heightScale": 0.94
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.86
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "Mass Effect™ Legendary Edition",
       "keys": [
         "9pkwht7g60wq",
@@ -6728,7 +9385,7 @@
         "mass-effect-legendary-edition"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9PKWHT7G60WQ",
       "offsets": {
@@ -6884,7 +9541,7 @@
         "minecraft-dungeons"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9N8NJ74FZTG9",
       "offsets": {
@@ -6951,6 +9608,127 @@
       "toggleButtons": [
         "btn_l3"
       ]
+    },
+    {
+      "title": "Monster Hunter Wilds",
+      "keys": [
+        "9nmt6xfn0lvd",
+        "monster_hunter_wilds",
+        "monster-hunter-wilds"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG",
+      "basePreset": "COMPACT",
+      "productId": "9NMT6XFN0LVD",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.01
+        ],
+        "dpad": [
+          0.01,
+          -0.02
+        ],
+        "right_stick": [
+          -0.07,
+          0.01
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.04,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.44
+        ],
+        "btn_rt": [
+          0.0,
+          0.24
+        ],
+        "btn_rb": [
+          -0.04,
+          0.24
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.0,
+          -0.04
+        ],
+        "btn_x": [
+          -0.03,
+          -0.08
+        ],
+        "btn_y": [
+          -0.05,
+          -0.15
+        ],
+        "btn_b": [
+          -0.01,
+          -0.13
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "right_stick": 0.94,
+        "dpad": 0.96,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_a": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.92,
+        "btn_l3": 0.6,
+        "btn_r3": 0.6
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_rt": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.16,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.16,
+          "heightScale": 0.88
+        },
+        "btn_l3": {
+          "heightScale": 0.82
+        },
+        "btn_r3": {
+          "heightScale": 0.82
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "Mortal Kombat 11",
@@ -7547,7 +10325,7 @@
         "no-man-s-sky"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "BQVQTL3PCH05",
       "offsets": {
@@ -7623,7 +10401,7 @@
         "overcooked-2"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "BVJLKDG2TX8H",
       "offsets": {
@@ -7698,7 +10476,7 @@
         "palworld"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NKV34XDW014",
       "offsets": {
@@ -7764,6 +10542,161 @@
       },
       "toggleButtons": [
         "btn_l3"
+      ]
+    },
+    {
+      "title": "Party Animals",
+      "keys": [
+        "9mz08rdq4dm1",
+        "party_animals",
+        "party-animals"
+      ],
+      "source": "genre_auto",
+      "genre": "FIGHTING",
+      "basePreset": "FIGHTING",
+      "productId": "9MZ08RDQ4DM1",
+      "offsets": {
+        "dpad": [
+          -0.14,
+          -0.06
+        ],
+        "left_stick": [
+          0.18,
+          0.05
+        ],
+        "right_stick": [
+          -0.17,
+          0.05
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.03,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_r3": [
+          -0.05,
+          0.23
+        ],
+        "btn_x": [
+          -0.1,
+          -0.14
+        ],
+        "btn_y": [
+          -0.06,
+          -0.02
+        ],
+        "btn_rb": [
+          0.1,
+          0.55
+        ],
+        "btn_a": [
+          -0.16,
+          -0.06
+        ],
+        "btn_b": [
+          -0.12,
+          0.06
+        ],
+        "btn_rt": [
+          0.01,
+          0.75
+        ],
+        "custom_3": [
+          0.26,
+          -0.05
+        ],
+        "custom_4": [
+          0.4,
+          -0.05
+        ]
+      },
+      "scales": {
+        "dpad": 1.16,
+        "left_stick": 0.7,
+        "right_stick": 0.64,
+        "btn_rb": 0.96,
+        "btn_rt": 0.96,
+        "btn_lt": 0.9,
+        "btn_lb": 0.9,
+        "btn_l3": 0.74,
+        "btn_r3": 0.74,
+        "custom_3": 0.92,
+        "custom_4": 0.92
+      },
+      "opacities": {
+        "left_stick": 0.45,
+        "right_stick": 0.4,
+        "btn_l3": 0.44,
+        "btn_r3": 0.44
+      },
+      "behaviors": {
+        "btn_x": {
+          "widthScale": 1.1,
+          "heightScale": 0.94
+        },
+        "btn_y": {
+          "widthScale": 1.1,
+          "heightScale": 0.94
+        },
+        "btn_a": {
+          "widthScale": 1.1,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.1,
+          "heightScale": 0.94
+        },
+        "btn_rt": {
+          "widthScale": 0.96
+        },
+        "btn_lt": {
+          "heightScale": 0.86
+        },
+        "btn_lb": {
+          "heightScale": 0.86
+        },
+        "btn_l3": {
+          "widthScale": 0.92,
+          "heightScale": 0.78
+        },
+        "btn_r3": {
+          "widthScale": 0.92,
+          "heightScale": 0.78
+        },
+        "custom_3": {
+          "widthScale": 1.04,
+          "heightScale": 0.86
+        },
+        "custom_4": {
+          "widthScale": 1.04,
+          "heightScale": 0.86
+        }
+      },
+      "abxySplit": true,
+      "customButtons": [
+        {
+          "isRound": false,
+          "buttons": [
+            0,
+            2
+          ],
+          "id": "custom_3"
+        },
+        {
+          "isRound": false,
+          "buttons": [
+            1,
+            3
+          ],
+          "id": "custom_4"
+        }
       ]
     },
     {
@@ -7845,6 +10778,127 @@
           "widthScale": 1.12
         }
       }
+    },
+    {
+      "title": "Phasmophobia (Game Preview)",
+      "keys": [
+        "9n6d60sbzn05",
+        "phasmophobia_game_preview",
+        "phasmophobia-game-preview"
+      ],
+      "source": "genre_auto",
+      "genre": "HORROR_STEALTH",
+      "basePreset": "STANDARD",
+      "productId": "9N6D60SBZN05",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.02
+        ],
+        "dpad": [
+          0.01,
+          0.04
+        ],
+        "right_stick": [
+          -0.05,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.01,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.11
+        ],
+        "btn_x": [
+          -0.01,
+          -0.23
+        ],
+        "btn_y": [
+          0.04,
+          -0.18
+        ]
+      },
+      "scales": {
+        "right_stick": 1.04,
+        "dpad": 0.82,
+        "btn_lt": 1.04,
+        "btn_rt": 1.06,
+        "btn_lb": 0.94,
+        "btn_rb": 0.94,
+        "btn_l3": 0.84,
+        "btn_r3": 0.86,
+        "btn_x": 0.96,
+        "btn_y": 0.92
+      },
+      "opacities": {
+        "dpad": 0.55,
+        "btn_l3": 0.55,
+        "btn_r3": 0.55,
+        "btn_lb": 0.68,
+        "btn_rb": 0.68,
+        "btn_view": 0.58,
+        "btn_menu": 0.58
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.22,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_a": {
+          "widthScale": 1.12,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "Plants vs. Zombies: Battle for Neighborville™",
@@ -8056,7 +11110,7 @@
         "plants-vs-zombies-replanted"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9PGSDFM3JD85",
       "offsets": {
@@ -8131,7 +11185,7 @@
         "plateup"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9P2HHT3VS7MP",
       "offsets": {
@@ -8301,6 +11355,497 @@
       ]
     },
     {
+      "title": "Rayman Legends",
+      "keys": [
+        "c26k4dvgr45b",
+        "rayman_legends",
+        "rayman-legends"
+      ],
+      "source": "genre_auto",
+      "genre": "PLATFORMER",
+      "basePreset": "STANDARD",
+      "productId": "C26K4DVGR45B",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.04
+        ],
+        "dpad": [
+          0.02,
+          -0.03
+        ],
+        "right_stick": [
+          -0.13,
+          0.04
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.03,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.0,
+          0.33
+        ],
+        "btn_rb": [
+          -0.04,
+          0.31
+        ],
+        "btn_r3": [
+          -0.05,
+          0.43
+        ],
+        "btn_x": [
+          -0.06,
+          0.02
+        ],
+        "btn_a": [
+          0.0,
+          -0.05
+        ],
+        "btn_y": [
+          -0.09,
+          -0.08
+        ],
+        "btn_b": [
+          -0.02,
+          -0.15
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "dpad": 1.06,
+        "right_stick": 0.68,
+        "btn_lt": 0.94,
+        "btn_lb": 0.94,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76,
+        "btn_a": 1.06,
+        "btn_x": 1.04,
+        "btn_b": 0.96,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "right_stick": 0.44,
+        "btn_l3": 0.48,
+        "btn_r3": 0.48
+      },
+      "behaviors": {
+        "btn_a": {
+          "widthScale": 1.22,
+          "heightScale": 0.96
+        },
+        "btn_x": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_rb": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.88
+        },
+        "btn_lb": {
+          "heightScale": 0.86
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "Ready or Not",
+      "keys": [
+        "9nbr63pt4fzc",
+        "ready_or_not",
+        "ready-or-not"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9NBR63PT4FZC",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.04
+        ],
+        "right_stick": [
+          -0.04,
+          -0.03
+        ],
+        "btn_b": [
+          -0.03,
+          0.08
+        ],
+        "btn_a": [
+          0.03,
+          -0.23
+        ],
+        "btn_x": [
+          -0.01,
+          -0.26
+        ],
+        "btn_y": [
+          0.04,
+          -0.18
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.0,
+          0.26
+        ],
+        "btn_rt": [
+          -0.01,
+          0.07
+        ],
+        "btn_rb": [
+          -0.06,
+          0.07
+        ],
+        "btn_r3": [
+          0.0,
+          0.26
+        ]
+      },
+      "scales": {
+        "right_stick": 1.08,
+        "dpad": 0.74,
+        "btn_lt": 1.04,
+        "btn_rt": 1.06,
+        "btn_lb": 0.94,
+        "btn_rb": 0.94,
+        "btn_l3": 0.9,
+        "btn_r3": 0.92,
+        "btn_x": 0.94,
+        "btn_y": 0.9
+      },
+      "opacities": {
+        "dpad": 0.55
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.22,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.26,
+          "heightScale": 1.16
+        },
+        "btn_lb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.86
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.16,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "REMATCH",
+      "keys": [
+        "9n5k7hwxl4q6",
+        "rematch"
+      ],
+      "source": "genre_auto",
+      "genre": "SPORTS",
+      "basePreset": "SPORTS",
+      "productId": "9N5K7HWXL4Q6",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.04
+        ],
+        "dpad": [
+          0.02,
+          0.04
+        ],
+        "right_stick": [
+          -0.11,
+          0.02
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.04,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.44
+        ],
+        "btn_rt": [
+          0.0,
+          0.32
+        ],
+        "btn_rb": [
+          -0.04,
+          0.26
+        ],
+        "btn_r3": [
+          -0.05,
+          0.41
+        ],
+        "btn_a": [
+          -0.02,
+          -0.05
+        ],
+        "btn_b": [
+          -0.01,
+          -0.14
+        ],
+        "btn_x": [
+          -0.06,
+          -0.06
+        ],
+        "btn_y": [
+          -0.07,
+          -0.14
+        ]
+      },
+      "scales": {
+        "left_stick": 1.06,
+        "right_stick": 0.82,
+        "dpad": 0.74,
+        "btn_rt": 1.04,
+        "btn_lb": 0.94,
+        "btn_rb": 0.94,
+        "btn_a": 1.06,
+        "btn_b": 1.04,
+        "btn_l3": 0.78,
+        "btn_r3": 0.78
+      },
+      "opacities": {
+        "dpad": 0.52,
+        "btn_l3": 0.48,
+        "btn_r3": 0.48,
+        "right_stick": 0.78
+      },
+      "behaviors": {
+        "btn_rt": {
+          "pressMode": "TOGGLE_HOLD",
+          "widthScale": 1.2,
+          "heightScale": 0.92
+        },
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_l3": {
+          "widthScale": 0.96,
+          "heightScale": 0.8
+        },
+        "btn_r3": {
+          "widthScale": 0.96,
+          "heightScale": 0.8
+        },
+        "btn_a": {
+          "widthScale": 1.2,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.06,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.9
+        }
+      },
+      "toggleButtons": [
+        "btn_rt"
+      ],
+      "abxySplit": true
+    },
+    {
+      "title": "RESIDENT EVIL 2",
+      "keys": [
+        "bwmh951m3g3p",
+        "resident_evil_2",
+        "resident-evil-2"
+      ],
+      "source": "genre_auto",
+      "genre": "HORROR_STEALTH",
+      "basePreset": "STANDARD",
+      "productId": "BWMH951M3G3P",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.02
+        ],
+        "dpad": [
+          0.01,
+          0.04
+        ],
+        "right_stick": [
+          -0.05,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.01,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.11
+        ],
+        "btn_x": [
+          -0.01,
+          -0.23
+        ],
+        "btn_y": [
+          0.04,
+          -0.18
+        ]
+      },
+      "scales": {
+        "right_stick": 1.04,
+        "dpad": 0.82,
+        "btn_lt": 1.04,
+        "btn_rt": 1.06,
+        "btn_lb": 0.94,
+        "btn_rb": 0.94,
+        "btn_l3": 0.84,
+        "btn_r3": 0.86,
+        "btn_x": 0.96,
+        "btn_y": 0.92
+      },
+      "opacities": {
+        "dpad": 0.55,
+        "btn_l3": 0.55,
+        "btn_r3": 0.55,
+        "btn_lb": 0.68,
+        "btn_rb": 0.68,
+        "btn_view": 0.58,
+        "btn_menu": 0.58
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.22,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_a": {
+          "widthScale": 1.12,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "RESIDENT EVIL 7 biohazard",
       "keys": [
         "bvfdtj1xf6cs",
@@ -8409,7 +11954,7 @@
         "runescape-dragonwilds"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9P402RWR63H4",
       "offsets": {
@@ -8478,6 +12023,234 @@
       ]
     },
     {
+      "title": "Rust Console Edition X|S",
+      "keys": [
+        "9pjvj4wf031h",
+        "rust_console_edition_x_s",
+        "rust-console-edition-x-s"
+      ],
+      "source": "genre_auto",
+      "genre": "SURVIVAL",
+      "basePreset": "STANDARD",
+      "productId": "9PJVJ4WF031H",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.02
+        ],
+        "dpad": [
+          0.01,
+          0.03
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.02,
+          -0.05
+        ],
+        "btn_b": [
+          -0.13,
+          -0.14
+        ],
+        "btn_x": [
+          0.1,
+          -0.14
+        ],
+        "btn_y": [
+          -0.01,
+          -0.2
+        ]
+      },
+      "scales": {
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_b": 0.96,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.68,
+        "btn_l3": 0.64,
+        "btn_r3": 0.64
+      },
+      "behaviors": {
+        "btn_lb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "Sea of Thieves: 2026 Edition",
+      "keys": [
+        "9p2n57mc619k",
+        "sea_of_thieves_2026_edition",
+        "sea-of-thieves-2026-edition"
+      ],
+      "source": "genre_auto",
+      "genre": "SURVIVAL",
+      "basePreset": "STANDARD",
+      "productId": "9P2N57MC619K",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.02
+        ],
+        "dpad": [
+          0.01,
+          0.03
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.02,
+          -0.05
+        ],
+        "btn_b": [
+          -0.13,
+          -0.14
+        ],
+        "btn_x": [
+          0.1,
+          -0.14
+        ],
+        "btn_y": [
+          -0.01,
+          -0.2
+        ]
+      },
+      "scales": {
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_b": 0.96,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.68,
+        "btn_l3": 0.64,
+        "btn_r3": 0.64
+      },
+      "behaviors": {
+        "btn_lb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "Shift At Midnight",
       "keys": [
         "9n0wdpmxnhwn",
@@ -8485,7 +12258,7 @@
         "shift-at-midnight"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9N0WDPMXNHWN",
       "offsets": {
@@ -8634,6 +12407,138 @@
       }
     },
     {
+      "title": "Slime Rancher",
+      "keys": [
+        "c2nc88m7nwz1",
+        "slime_rancher",
+        "slime-rancher"
+      ],
+      "source": "genre_auto",
+      "genre": "SIMULATION",
+      "basePreset": "COMPACT",
+      "productId": "C2NC88M7NWZ1",
+      "offsets": {
+        "left_stick": [
+          0.02,
+          0.01
+        ],
+        "dpad": [
+          0.02,
+          0.03
+        ],
+        "right_stick": [
+          -0.05,
+          0.01
+        ],
+        "btn_lt": [
+          -0.02,
+          0.34
+        ],
+        "btn_lb": [
+          0.02,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.02,
+          0.3
+        ],
+        "btn_rb": [
+          -0.02,
+          0.29
+        ],
+        "btn_r3": [
+          -0.04,
+          0.42
+        ],
+        "btn_x": [
+          0.0,
+          -0.12
+        ],
+        "btn_y": [
+          0.04,
+          0.0
+        ],
+        "btn_a": [
+          -0.06,
+          -0.04
+        ],
+        "btn_b": [
+          -0.02,
+          0.08
+        ]
+      },
+      "scales": {
+        "left_stick": 0.92,
+        "right_stick": 0.92,
+        "dpad": 0.88,
+        "btn_l3": 0.9,
+        "btn_r3": 0.9,
+        "btn_a": 0.96,
+        "btn_b": 0.96,
+        "btn_x": 0.94,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "dpad": 0.76,
+        "btn_lt": 0.82,
+        "btn_rt": 0.82,
+        "btn_lb": 0.82,
+        "btn_rb": 0.82,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76
+      },
+      "behaviors": {
+        "btn_lt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_rt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_lb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_rb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_l3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_a": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_b": {
+          "widthScale": 1.08,
+          "heightScale": 0.9
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        }
+      },
+      "analogSwipeTriggers": true,
+      "abxySplit": true
+    },
+    {
       "title": "Sniper Ghost Warrior Contracts 2",
       "keys": [
         "9nv8bwgh15gn",
@@ -8742,7 +12647,7 @@
         "south-park-the-fractured-but-whole"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "C4VLMWJWM7BG",
       "offsets": {
@@ -8818,7 +12723,7 @@
         "south-park-the-stick-of-truth"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "C0QDQ0KX4HDV",
       "offsets": {
@@ -8894,7 +12799,7 @@
         "spongebob-squarepants-the-patrick-star-game"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NMF3KXT4P4G",
       "offsets": {
@@ -8961,6 +12866,367 @@
       "toggleButtons": [
         "btn_l3"
       ]
+    },
+    {
+      "title": "Spyro™ Reignited Trilogy",
+      "keys": [
+        "bwhfznsl0pb5",
+        "spyro_reignited_trilogy",
+        "spyro-reignited-trilogy"
+      ],
+      "source": "genre_auto",
+      "genre": "PLATFORMER",
+      "basePreset": "STANDARD",
+      "productId": "BWHFZNSL0PB5",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.04
+        ],
+        "dpad": [
+          0.02,
+          -0.03
+        ],
+        "right_stick": [
+          -0.13,
+          0.04
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.03,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.0,
+          0.33
+        ],
+        "btn_rb": [
+          -0.04,
+          0.31
+        ],
+        "btn_r3": [
+          -0.05,
+          0.43
+        ],
+        "btn_x": [
+          -0.06,
+          0.02
+        ],
+        "btn_a": [
+          0.0,
+          -0.05
+        ],
+        "btn_y": [
+          -0.09,
+          -0.08
+        ],
+        "btn_b": [
+          -0.02,
+          -0.15
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "dpad": 1.06,
+        "right_stick": 0.68,
+        "btn_lt": 0.94,
+        "btn_lb": 0.94,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76,
+        "btn_a": 1.06,
+        "btn_x": 1.04,
+        "btn_b": 0.96,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "right_stick": 0.44,
+        "btn_l3": 0.48,
+        "btn_r3": 0.48
+      },
+      "behaviors": {
+        "btn_a": {
+          "widthScale": 1.22,
+          "heightScale": 0.96
+        },
+        "btn_x": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_rb": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.88
+        },
+        "btn_lb": {
+          "heightScale": 0.86
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "STAR WARS Jedi: Fallen Order™",
+      "keys": [
+        "c2csdtscbz0c",
+        "star_wars_jedi_fallen_order",
+        "star-wars-jedi-fallen-order"
+      ],
+      "source": "genre_auto",
+      "genre": "ACTION_ADVENTURE",
+      "basePreset": "STANDARD",
+      "productId": "C2CSDTSCBZ0C",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.02
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.03,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.1
+        ],
+        "btn_x": [
+          -0.02,
+          -0.16
+        ],
+        "btn_y": [
+          0.02,
+          -0.18
+        ]
+      },
+      "scales": {
+        "left_stick": 1.04,
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.86,
+        "btn_r3": 0.9,
+        "btn_b": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.7,
+        "btn_l3": 0.75,
+        "btn_r3": 0.85
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.12,
+          "heightScale": 0.94
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.86
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "STAR WARS Jedi: Survivor™",
+      "keys": [
+        "9pgc82v0dxfs",
+        "star_wars_jedi_survivor",
+        "star-wars-jedi-survivor"
+      ],
+      "source": "genre_auto",
+      "genre": "ACTION_ADVENTURE",
+      "basePreset": "STANDARD",
+      "productId": "9PGC82V0DXFS",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.02
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.03,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.1
+        ],
+        "btn_x": [
+          -0.02,
+          -0.16
+        ],
+        "btn_y": [
+          0.02,
+          -0.18
+        ]
+      },
+      "scales": {
+        "left_stick": 1.04,
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.86,
+        "btn_r3": 0.9,
+        "btn_b": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.7,
+        "btn_l3": 0.75,
+        "btn_r3": 0.85
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.12,
+          "heightScale": 0.94
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.86
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "STAR WARS™ Battlefront™ II",
@@ -9071,7 +13337,7 @@
         "stardew-valley"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "C3D891Z6TNQM",
       "offsets": {
@@ -9146,7 +13412,7 @@
         "starfield"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NCJSXWZTP88",
       "offsets": {
@@ -9305,7 +13571,7 @@
         "state-of-decay-2-juggernaut-edition"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NT4X7P8B9NB",
       "offsets": {
@@ -9453,6 +13719,233 @@
       }
     },
     {
+      "title": "Subnautica",
+      "keys": [
+        "bx3s1q5dvhrd",
+        "subnautica"
+      ],
+      "source": "genre_auto",
+      "genre": "SURVIVAL",
+      "basePreset": "STANDARD",
+      "productId": "BX3S1Q5DVHRD",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.02
+        ],
+        "dpad": [
+          0.01,
+          0.03
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.02,
+          -0.05
+        ],
+        "btn_b": [
+          -0.13,
+          -0.14
+        ],
+        "btn_x": [
+          0.1,
+          -0.14
+        ],
+        "btn_y": [
+          -0.01,
+          -0.2
+        ]
+      },
+      "scales": {
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_b": 0.96,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.68,
+        "btn_l3": 0.64,
+        "btn_r3": 0.64
+      },
+      "behaviors": {
+        "btn_lb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "Subnautica 2 (Game Preview)",
+      "keys": [
+        "9pjpcb188svg",
+        "subnautica_2_game_preview",
+        "subnautica-2-game-preview"
+      ],
+      "source": "genre_auto",
+      "genre": "SURVIVAL",
+      "basePreset": "STANDARD",
+      "productId": "9PJPCB188SVG",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.02
+        ],
+        "dpad": [
+          0.01,
+          0.03
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.02,
+          -0.05
+        ],
+        "btn_b": [
+          -0.13,
+          -0.14
+        ],
+        "btn_x": [
+          0.1,
+          -0.14
+        ],
+        "btn_y": [
+          -0.01,
+          -0.2
+        ]
+      },
+      "scales": {
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_b": 0.96,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.68,
+        "btn_l3": 0.64,
+        "btn_r3": 0.64
+      },
+      "behaviors": {
+        "btn_lb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "Super Mega Baseball™ 4",
       "keys": [
         "9n93v5m3tg4n",
@@ -9460,7 +13953,7 @@
         "super-mega-baseball-4"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9N93V5M3TG4N",
       "offsets": {
@@ -9536,7 +14029,7 @@
         "supermarket-simulator"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NR0GCBSLDW4",
       "offsets": {
@@ -9612,7 +14105,7 @@
         "tcg-card-shop-simulator"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9P9GX5D8H9DW",
       "offsets": {
@@ -9687,7 +14180,7 @@
         "terraria"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "BTNPS60N3114",
       "offsets": {
@@ -10012,7 +14505,7 @@
         "the-elder-scrolls-iv-oblivion-remastered"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NQR437K7PQH",
       "offsets": {
@@ -10088,7 +14581,7 @@
         "the-elder-scrolls-v-skyrim-special-edition"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "BQ1W1T1FC14W",
       "offsets": {
@@ -10359,6 +14852,259 @@
       ]
     },
     {
+      "title": "The Outlast Trials",
+      "keys": [
+        "9nr13rf1v2wv",
+        "the_outlast_trials",
+        "the-outlast-trials"
+      ],
+      "source": "genre_auto",
+      "genre": "HORROR_STEALTH",
+      "basePreset": "STANDARD",
+      "productId": "9NR13RF1V2WV",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.02
+        ],
+        "dpad": [
+          0.01,
+          0.04
+        ],
+        "right_stick": [
+          -0.05,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.01,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.11
+        ],
+        "btn_x": [
+          -0.01,
+          -0.23
+        ],
+        "btn_y": [
+          0.04,
+          -0.18
+        ]
+      },
+      "scales": {
+        "right_stick": 1.04,
+        "dpad": 0.82,
+        "btn_lt": 1.04,
+        "btn_rt": 1.06,
+        "btn_lb": 0.94,
+        "btn_rb": 0.94,
+        "btn_l3": 0.84,
+        "btn_r3": 0.86,
+        "btn_x": 0.96,
+        "btn_y": 0.92
+      },
+      "opacities": {
+        "dpad": 0.55,
+        "btn_l3": 0.55,
+        "btn_r3": 0.55,
+        "btn_lb": 0.68,
+        "btn_rb": 0.68,
+        "btn_view": 0.58,
+        "btn_menu": 0.58
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.22,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_a": {
+          "widthScale": 1.12,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "The Sims™ 4",
+      "keys": [
+        "c08jxnk0vg5l",
+        "the_sims_4",
+        "the-sims-4"
+      ],
+      "source": "genre_auto",
+      "genre": "SIMULATION",
+      "basePreset": "COMPACT",
+      "productId": "C08JXNK0VG5L",
+      "offsets": {
+        "left_stick": [
+          0.02,
+          0.01
+        ],
+        "dpad": [
+          0.02,
+          0.03
+        ],
+        "right_stick": [
+          -0.05,
+          0.01
+        ],
+        "btn_lt": [
+          -0.02,
+          0.34
+        ],
+        "btn_lb": [
+          0.02,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.02,
+          0.3
+        ],
+        "btn_rb": [
+          -0.02,
+          0.29
+        ],
+        "btn_r3": [
+          -0.04,
+          0.42
+        ],
+        "btn_x": [
+          0.0,
+          -0.12
+        ],
+        "btn_y": [
+          0.04,
+          0.0
+        ],
+        "btn_a": [
+          -0.06,
+          -0.04
+        ],
+        "btn_b": [
+          -0.02,
+          0.08
+        ]
+      },
+      "scales": {
+        "left_stick": 0.92,
+        "right_stick": 0.92,
+        "dpad": 0.88,
+        "btn_l3": 0.9,
+        "btn_r3": 0.9,
+        "btn_a": 0.96,
+        "btn_b": 0.96,
+        "btn_x": 0.94,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "dpad": 0.76,
+        "btn_lt": 0.82,
+        "btn_rt": 0.82,
+        "btn_lb": 0.82,
+        "btn_rb": 0.82,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76
+      },
+      "behaviors": {
+        "btn_lt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_rt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_lb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_rb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_l3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_a": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_b": {
+          "widthScale": 1.08,
+          "heightScale": 0.9
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        }
+      },
+      "analogSwipeTriggers": true,
+      "abxySplit": true
+    },
+    {
       "title": "The Witcher 3: Wild Hunt — Remastered",
       "keys": [
         "c261457lcnmj",
@@ -10366,7 +15112,7 @@
         "the-witcher-3-wild-hunt-remastered"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "C261457LCNMJ",
       "offsets": {
@@ -10542,7 +15288,7 @@
         "thronefall"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NWWL1CBWFCG",
       "offsets": {
@@ -11026,7 +15772,7 @@
         "trailmakers"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NSFGM8J6MBJ",
       "offsets": {
@@ -11306,6 +16052,236 @@
       ]
     },
     {
+      "title": "Unravel Two",
+      "keys": [
+        "c4vklmg1hlzw",
+        "unravel_two",
+        "unravel-two"
+      ],
+      "source": "genre_auto",
+      "genre": "PLATFORMER",
+      "basePreset": "STANDARD",
+      "productId": "C4VKLMG1HLZW",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.04
+        ],
+        "dpad": [
+          0.02,
+          -0.03
+        ],
+        "right_stick": [
+          -0.13,
+          0.04
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.03,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.0,
+          0.33
+        ],
+        "btn_rb": [
+          -0.04,
+          0.31
+        ],
+        "btn_r3": [
+          -0.05,
+          0.43
+        ],
+        "btn_x": [
+          -0.06,
+          0.02
+        ],
+        "btn_a": [
+          0.0,
+          -0.05
+        ],
+        "btn_y": [
+          -0.09,
+          -0.08
+        ],
+        "btn_b": [
+          -0.02,
+          -0.15
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "dpad": 1.06,
+        "right_stick": 0.68,
+        "btn_lt": 0.94,
+        "btn_lb": 0.94,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76,
+        "btn_a": 1.06,
+        "btn_x": 1.04,
+        "btn_b": 0.96,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "right_stick": 0.44,
+        "btn_l3": 0.48,
+        "btn_r3": 0.48
+      },
+      "behaviors": {
+        "btn_a": {
+          "widthScale": 1.22,
+          "heightScale": 0.96
+        },
+        "btn_x": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_rb": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.88
+        },
+        "btn_lb": {
+          "heightScale": 0.86
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "Valheim",
+      "keys": [
+        "9ncbl78cg9n7",
+        "valheim"
+      ],
+      "source": "genre_auto",
+      "genre": "SURVIVAL",
+      "basePreset": "STANDARD",
+      "productId": "9NCBL78CG9N7",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.02
+        ],
+        "dpad": [
+          0.01,
+          0.03
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.02,
+          -0.05
+        ],
+        "btn_b": [
+          -0.13,
+          -0.14
+        ],
+        "btn_x": [
+          0.1,
+          -0.14
+        ],
+        "btn_y": [
+          -0.01,
+          -0.2
+        ]
+      },
+      "scales": {
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_b": 0.96,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.68,
+        "btn_l3": 0.64,
+        "btn_r3": 0.64
+      },
+      "behaviors": {
+        "btn_lb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.18,
+          "heightScale": 0.9
+        },
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "Vampire Survivors",
       "keys": [
         "9pd5bm2z8c4l",
@@ -11313,7 +16289,7 @@
         "vampire-survivors"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9PD5BM2Z8C4L",
       "offsets": {
@@ -11894,7 +16870,7 @@
         "wobbly-life"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9NS86BQ33SPX",
       "offsets": {
@@ -12064,6 +17040,129 @@
       ]
     },
     {
+      "title": "World War Z",
+      "keys": [
+        "bwq5fc9wdj6h",
+        "world_war_z",
+        "world-war-z"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BWQ5FC9WDJ6H",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.04
+        ],
+        "right_stick": [
+          -0.04,
+          -0.03
+        ],
+        "btn_b": [
+          -0.03,
+          0.08
+        ],
+        "btn_a": [
+          0.03,
+          -0.23
+        ],
+        "btn_x": [
+          -0.01,
+          -0.26
+        ],
+        "btn_y": [
+          0.04,
+          -0.18
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.0,
+          0.26
+        ],
+        "btn_rt": [
+          -0.01,
+          0.07
+        ],
+        "btn_rb": [
+          -0.06,
+          0.07
+        ],
+        "btn_r3": [
+          0.0,
+          0.26
+        ]
+      },
+      "scales": {
+        "right_stick": 1.08,
+        "dpad": 0.74,
+        "btn_lt": 1.04,
+        "btn_rt": 1.06,
+        "btn_lb": 0.94,
+        "btn_rb": 0.94,
+        "btn_l3": 0.9,
+        "btn_r3": 0.92,
+        "btn_x": 0.94,
+        "btn_y": 0.9
+      },
+      "opacities": {
+        "dpad": 0.55
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.22,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.26,
+          "heightScale": 1.16
+        },
+        "btn_lb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.86
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.16,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "Wreckfest",
       "keys": [
         "brjnrz9n734v",
@@ -12153,7 +17252,7 @@
         "wuthering-waves"
       ],
       "source": "genre_auto",
-      "genre": "RPG_STRATEGY",
+      "genre": "RPG",
       "basePreset": "COMPACT",
       "productId": "9P41GS5W1C6L",
       "offsets": {
