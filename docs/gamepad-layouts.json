@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-04T13:34:33Z",
+  "updatedAt": "2026-12-05T12:25:32Z",
   "sources": [
     "Better xCloud (MIT)",
     "Gemini API / GitHub Models",
     "Microsoft Game Pass Catalog"
   ],
   "stats": {
-    "total": 181,
+    "total": 182,
     "community": 0,
     "ai": 0,
-    "genreAuto": 181
+    "genreAuto": 182
   },
   "games": [
     {
@@ -7429,6 +7429,129 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Hell Let Loose",
+      "keys": [
+        "9n44wk3wv2hj",
+        "hell_let_loose",
+        "hell-let-loose"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "9N44WK3WV2HJ",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.04
+        ],
+        "right_stick": [
+          -0.04,
+          -0.03
+        ],
+        "btn_b": [
+          -0.03,
+          0.08
+        ],
+        "btn_a": [
+          0.03,
+          -0.23
+        ],
+        "btn_x": [
+          -0.01,
+          -0.26
+        ],
+        "btn_y": [
+          0.04,
+          -0.18
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.0,
+          0.26
+        ],
+        "btn_rt": [
+          -0.01,
+          0.07
+        ],
+        "btn_rb": [
+          -0.06,
+          0.07
+        ],
+        "btn_r3": [
+          0.0,
+          0.26
+        ]
+      },
+      "scales": {
+        "right_stick": 1.08,
+        "dpad": 0.74,
+        "btn_lt": 1.04,
+        "btn_rt": 1.06,
+        "btn_lb": 0.94,
+        "btn_rb": 0.94,
+        "btn_l3": 0.9,
+        "btn_r3": 0.92,
+        "btn_x": 0.94,
+        "btn_y": 0.9
+      },
+      "opacities": {
+        "dpad": 0.55
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.22,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.26,
+          "heightScale": 1.16
+        },
+        "btn_lb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.86
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.16,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "Hell Let Loose: Vietnam",
