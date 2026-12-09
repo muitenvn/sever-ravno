@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T14:46:39Z",
+  "updatedAt": "2026-12-09T17:10:19Z",
   "sources": [
     "Better xCloud (MIT)",
     "Gemini API / GitHub Models",
     "Microsoft Game Pass Catalog"
   ],
   "stats": {
-    "total": 184,
+    "total": 188,
     "community": 0,
     "ai": 0,
-    "genreAuto": 184
+    "genreAuto": 188
   },
   "games": [
     {
@@ -7331,6 +7331,128 @@
       }
     },
     {
+      "title": "Grand Theft Auto IV",
+      "keys": [
+        "brq2sczctxf2",
+        "grand_theft_auto_iv",
+        "grand-theft-auto-iv"
+      ],
+      "source": "genre_auto",
+      "genre": "ACTION_ADVENTURE",
+      "basePreset": "STANDARD",
+      "productId": "BRQ2SCZCTXF2",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.02
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.03,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.1
+        ],
+        "btn_x": [
+          -0.02,
+          -0.16
+        ],
+        "btn_y": [
+          0.02,
+          -0.18
+        ]
+      },
+      "scales": {
+        "left_stick": 1.04,
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.86,
+        "btn_r3": 0.9,
+        "btn_b": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.7,
+        "btn_l3": 0.75,
+        "btn_r3": 0.85
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.12,
+          "heightScale": 0.94
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.86
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "Grounded",
       "keys": [
         "9pjthrnvh62h",
@@ -8502,6 +8624,138 @@
       "toggleButtons": [
         "btn_l3"
       ]
+    },
+    {
+      "title": "House Flipper 2",
+      "keys": [
+        "9n67z2d5phw2",
+        "house_flipper_2",
+        "house-flipper-2"
+      ],
+      "source": "genre_auto",
+      "genre": "SIMULATION",
+      "basePreset": "COMPACT",
+      "productId": "9N67Z2D5PHW2",
+      "offsets": {
+        "left_stick": [
+          0.02,
+          0.01
+        ],
+        "dpad": [
+          0.02,
+          0.03
+        ],
+        "right_stick": [
+          -0.05,
+          0.01
+        ],
+        "btn_lt": [
+          -0.02,
+          0.34
+        ],
+        "btn_lb": [
+          0.02,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.02,
+          0.3
+        ],
+        "btn_rb": [
+          -0.02,
+          0.29
+        ],
+        "btn_r3": [
+          -0.04,
+          0.42
+        ],
+        "btn_x": [
+          0.0,
+          -0.12
+        ],
+        "btn_y": [
+          0.04,
+          0.0
+        ],
+        "btn_a": [
+          -0.06,
+          -0.04
+        ],
+        "btn_b": [
+          -0.02,
+          0.08
+        ]
+      },
+      "scales": {
+        "left_stick": 0.92,
+        "right_stick": 0.92,
+        "dpad": 0.88,
+        "btn_l3": 0.9,
+        "btn_r3": 0.9,
+        "btn_a": 0.96,
+        "btn_b": 0.96,
+        "btn_x": 0.94,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "dpad": 0.76,
+        "btn_lt": 0.82,
+        "btn_rt": 0.82,
+        "btn_lb": 0.82,
+        "btn_rb": 0.82,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76
+      },
+      "behaviors": {
+        "btn_lt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_rt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_lb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_rb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_l3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_a": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_b": {
+          "widthScale": 1.08,
+          "heightScale": 0.9
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        }
+      },
+      "analogSwipeTriggers": true,
+      "abxySplit": true
     },
     {
       "title": "Human Fall Flat",
@@ -12703,6 +12957,133 @@
       ]
     },
     {
+      "title": "Sid Meier's Civilization VI",
+      "keys": [
+        "9n4rsg99kv1x",
+        "sid_meier_s_civilization_vi",
+        "sid-meier-s-civilization-vi"
+      ],
+      "source": "genre_auto",
+      "genre": "STRATEGY",
+      "basePreset": "COMPACT",
+      "productId": "9N4RSG99KV1X",
+      "offsets": {
+        "left_stick": [
+          -0.02,
+          0.02
+        ],
+        "dpad": [
+          -0.01,
+          0.04
+        ],
+        "right_stick": [
+          -0.03,
+          0.04
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.04,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.44
+        ],
+        "btn_rt": [
+          0.0,
+          0.24
+        ],
+        "btn_rb": [
+          -0.04,
+          0.24
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_x": [
+          0.01,
+          -0.1
+        ],
+        "btn_y": [
+          0.05,
+          0.02
+        ],
+        "btn_a": [
+          -0.05,
+          -0.03
+        ],
+        "btn_b": [
+          -0.01,
+          0.09
+        ]
+      },
+      "scales": {
+        "left_stick": 0.88,
+        "right_stick": 0.84,
+        "dpad": 0.9,
+        "btn_lt": 0.92,
+        "btn_rt": 0.92,
+        "btn_l3": 0.8,
+        "btn_r3": 0.8,
+        "btn_b": 0.96,
+        "btn_x": 0.94,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "btn_l3": 0.48,
+        "btn_r3": 0.48,
+        "btn_lt": 0.62,
+        "btn_rt": 0.62
+      },
+      "behaviors": {
+        "btn_lb": {
+          "widthScale": 1.18,
+          "heightScale": 0.86
+        },
+        "btn_rb": {
+          "widthScale": 1.18,
+          "heightScale": 0.86
+        },
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.84
+        },
+        "btn_rt": {
+          "widthScale": 1.14,
+          "heightScale": 0.84
+        },
+        "btn_l3": {
+          "widthScale": 0.96,
+          "heightScale": 0.78
+        },
+        "btn_r3": {
+          "widthScale": 0.96,
+          "heightScale": 0.78
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.88
+        },
+        "btn_b": {
+          "widthScale": 1.12,
+          "heightScale": 0.88
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.86
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.86
+        }
+      },
+      "abxySplit": true
+    },
+    {
       "title": "Skate 3",
       "keys": [
         "bnkdkqxmxrr2",
@@ -15226,6 +15607,127 @@
           ]
         }
       ]
+    },
+    {
+      "title": "The Outer Worlds 2",
+      "keys": [
+        "9p8rmkxrml7d",
+        "the_outer_worlds_2",
+        "the-outer-worlds-2"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG",
+      "basePreset": "COMPACT",
+      "productId": "9P8RMKXRML7D",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.01
+        ],
+        "dpad": [
+          0.01,
+          -0.02
+        ],
+        "right_stick": [
+          -0.07,
+          0.01
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.04,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.44
+        ],
+        "btn_rt": [
+          0.0,
+          0.24
+        ],
+        "btn_rb": [
+          -0.04,
+          0.24
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.0,
+          -0.04
+        ],
+        "btn_x": [
+          -0.03,
+          -0.08
+        ],
+        "btn_y": [
+          -0.05,
+          -0.15
+        ],
+        "btn_b": [
+          -0.01,
+          -0.13
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "right_stick": 0.94,
+        "dpad": 0.96,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_a": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.92,
+        "btn_l3": 0.6,
+        "btn_r3": 0.6
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_rt": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.16,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.16,
+          "heightScale": 0.88
+        },
+        "btn_l3": {
+          "heightScale": 0.82
+        },
+        "btn_r3": {
+          "heightScale": 0.82
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "The Outlast Trials",
