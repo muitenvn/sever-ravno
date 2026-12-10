@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T17:10:19Z",
+  "updatedAt": "2026-12-10T18:43:36Z",
   "sources": [
     "Better xCloud (MIT)",
     "Gemini API / GitHub Models",
     "Microsoft Game Pass Catalog"
   ],
   "stats": {
-    "total": 188,
+    "total": 189,
     "community": 0,
     "ai": 0,
-    "genreAuto": 188
+    "genreAuto": 189
   },
   "games": [
     {
@@ -10677,6 +10677,127 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Mount & Blade II: Bannerlord",
+      "keys": [
+        "9pdhwz7x3p03",
+        "mount_blade_ii_bannerlord",
+        "mount-blade-ii-bannerlord"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG",
+      "basePreset": "COMPACT",
+      "productId": "9PDHWZ7X3P03",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.01
+        ],
+        "dpad": [
+          0.01,
+          -0.02
+        ],
+        "right_stick": [
+          -0.07,
+          0.01
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.04,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.44
+        ],
+        "btn_rt": [
+          0.0,
+          0.24
+        ],
+        "btn_rb": [
+          -0.04,
+          0.24
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.0,
+          -0.04
+        ],
+        "btn_x": [
+          -0.03,
+          -0.08
+        ],
+        "btn_y": [
+          -0.05,
+          -0.15
+        ],
+        "btn_b": [
+          -0.01,
+          -0.13
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "right_stick": 0.94,
+        "dpad": 0.96,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_a": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.92,
+        "btn_l3": 0.6,
+        "btn_r3": 0.6
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_rt": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.16,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.16,
+          "heightScale": 0.88
+        },
+        "btn_l3": {
+          "heightScale": 0.82
+        },
+        "btn_r3": {
+          "heightScale": 0.82
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "NBA 2K27 (XBOX Series X|S)",
