@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T18:44:48Z",
+  "updatedAt": "2026-12-13T18:12:12Z",
   "sources": [
     "Better xCloud (MIT)",
     "Gemini API / GitHub Models",
     "Microsoft Game Pass Catalog"
   ],
   "stats": {
-    "total": 191,
+    "total": 194,
     "community": 0,
     "ai": 0,
-    "genreAuto": 191
+    "genreAuto": 194
   },
   "games": [
     {
@@ -2158,6 +2158,252 @@
           ]
         }
       ]
+    },
+    {
+      "title": "BioShock Infinite: Legacy Edition",
+      "keys": [
+        "btc8br7v276x",
+        "bioshock_infinite_legacy_edition",
+        "bioshock-infinite-legacy-edition"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BTC8BR7V276X",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.04
+        ],
+        "right_stick": [
+          -0.04,
+          -0.03
+        ],
+        "btn_b": [
+          -0.03,
+          0.08
+        ],
+        "btn_a": [
+          0.03,
+          -0.23
+        ],
+        "btn_x": [
+          -0.01,
+          -0.26
+        ],
+        "btn_y": [
+          0.04,
+          -0.18
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.0,
+          0.26
+        ],
+        "btn_rt": [
+          -0.01,
+          0.07
+        ],
+        "btn_rb": [
+          -0.06,
+          0.07
+        ],
+        "btn_r3": [
+          0.0,
+          0.26
+        ]
+      },
+      "scales": {
+        "right_stick": 1.08,
+        "dpad": 0.74,
+        "btn_lt": 1.04,
+        "btn_rt": 1.06,
+        "btn_lb": 0.94,
+        "btn_rb": 0.94,
+        "btn_l3": 0.9,
+        "btn_r3": 0.92,
+        "btn_x": 0.94,
+        "btn_y": 0.9
+      },
+      "opacities": {
+        "dpad": 0.55
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.22,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.26,
+          "heightScale": 1.16
+        },
+        "btn_lb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.86
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.16,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        }
+      },
+      "abxySplit": true
+    },
+    {
+      "title": "BioShock: Legacy Edition",
+      "keys": [
+        "bncbcs5rjwh7",
+        "bioshock_legacy_edition",
+        "bioshock-legacy-edition"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BNCBCS5RJWH7",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.04
+        ],
+        "right_stick": [
+          -0.04,
+          -0.03
+        ],
+        "btn_b": [
+          -0.03,
+          0.08
+        ],
+        "btn_a": [
+          0.03,
+          -0.23
+        ],
+        "btn_x": [
+          -0.01,
+          -0.26
+        ],
+        "btn_y": [
+          0.04,
+          -0.18
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.0,
+          0.26
+        ],
+        "btn_rt": [
+          -0.01,
+          0.07
+        ],
+        "btn_rb": [
+          -0.06,
+          0.07
+        ],
+        "btn_r3": [
+          0.0,
+          0.26
+        ]
+      },
+      "scales": {
+        "right_stick": 1.08,
+        "dpad": 0.74,
+        "btn_lt": 1.04,
+        "btn_rt": 1.06,
+        "btn_lb": 0.94,
+        "btn_rb": 0.94,
+        "btn_l3": 0.9,
+        "btn_r3": 0.92,
+        "btn_x": 0.94,
+        "btn_y": 0.9
+      },
+      "opacities": {
+        "dpad": 0.55
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.22,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.26,
+          "heightScale": 1.16
+        },
+        "btn_lb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.86
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.16,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "Borderlands 3",
@@ -12885,6 +13131,138 @@
           "heightScale": 0.9
         }
       },
+      "abxySplit": true
+    },
+    {
+      "title": "Schedule I (Game Preview)",
+      "keys": [
+        "9nj383m4k6zl",
+        "schedule_i_game_preview",
+        "schedule-i-game-preview"
+      ],
+      "source": "genre_auto",
+      "genre": "SIMULATION",
+      "basePreset": "COMPACT",
+      "productId": "9NJ383M4K6ZL",
+      "offsets": {
+        "left_stick": [
+          0.02,
+          0.01
+        ],
+        "dpad": [
+          0.02,
+          0.03
+        ],
+        "right_stick": [
+          -0.05,
+          0.01
+        ],
+        "btn_lt": [
+          -0.02,
+          0.34
+        ],
+        "btn_lb": [
+          0.02,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.43
+        ],
+        "btn_rt": [
+          0.02,
+          0.3
+        ],
+        "btn_rb": [
+          -0.02,
+          0.29
+        ],
+        "btn_r3": [
+          -0.04,
+          0.42
+        ],
+        "btn_x": [
+          0.0,
+          -0.12
+        ],
+        "btn_y": [
+          0.04,
+          0.0
+        ],
+        "btn_a": [
+          -0.06,
+          -0.04
+        ],
+        "btn_b": [
+          -0.02,
+          0.08
+        ]
+      },
+      "scales": {
+        "left_stick": 0.92,
+        "right_stick": 0.92,
+        "dpad": 0.88,
+        "btn_l3": 0.9,
+        "btn_r3": 0.9,
+        "btn_a": 0.96,
+        "btn_b": 0.96,
+        "btn_x": 0.94,
+        "btn_y": 0.94
+      },
+      "opacities": {
+        "dpad": 0.76,
+        "btn_lt": 0.82,
+        "btn_rt": 0.82,
+        "btn_lb": 0.82,
+        "btn_rb": 0.82,
+        "btn_l3": 0.76,
+        "btn_r3": 0.76
+      },
+      "behaviors": {
+        "btn_lt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_rt": {
+          "analogSwipe": true,
+          "widthScale": 0.86,
+          "heightScale": 1.58
+        },
+        "btn_lb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_rb": {
+          "widthScale": 1.14,
+          "heightScale": 0.86
+        },
+        "btn_l3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.84
+        },
+        "btn_a": {
+          "widthScale": 1.1,
+          "heightScale": 0.9
+        },
+        "btn_b": {
+          "widthScale": 1.08,
+          "heightScale": 0.9
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.88
+        }
+      },
+      "analogSwipeTriggers": true,
       "abxySplit": true
     },
     {
