@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T18:12:12Z",
+  "updatedAt": "2026-12-14T19:51:49Z",
   "sources": [
     "Better xCloud (MIT)",
     "Gemini API / GitHub Models",
     "Microsoft Game Pass Catalog"
   ],
   "stats": {
-    "total": 194,
+    "total": 196,
     "community": 0,
     "ai": 0,
-    "genreAuto": 194
+    "genreAuto": 196
   },
   "games": [
     {
@@ -2158,6 +2158,129 @@
           ]
         }
       ]
+    },
+    {
+      "title": "BioShock 2: Legacy Edition",
+      "keys": [
+        "bp8t903fzl2x",
+        "bioshock_2_legacy_edition",
+        "bioshock-2-legacy-edition"
+      ],
+      "source": "genre_auto",
+      "genre": "FPS",
+      "basePreset": "FPS_PRO",
+      "productId": "BP8T903FZL2X",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.04
+        ],
+        "right_stick": [
+          -0.04,
+          -0.03
+        ],
+        "btn_b": [
+          -0.03,
+          0.08
+        ],
+        "btn_a": [
+          0.03,
+          -0.23
+        ],
+        "btn_x": [
+          -0.01,
+          -0.26
+        ],
+        "btn_y": [
+          0.04,
+          -0.18
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.0,
+          0.26
+        ],
+        "btn_rt": [
+          -0.01,
+          0.07
+        ],
+        "btn_rb": [
+          -0.06,
+          0.07
+        ],
+        "btn_r3": [
+          0.0,
+          0.26
+        ]
+      },
+      "scales": {
+        "right_stick": 1.08,
+        "dpad": 0.74,
+        "btn_lt": 1.04,
+        "btn_rt": 1.06,
+        "btn_lb": 0.94,
+        "btn_rb": 0.94,
+        "btn_l3": 0.9,
+        "btn_r3": 0.92,
+        "btn_x": 0.94,
+        "btn_y": 0.9
+      },
+      "opacities": {
+        "dpad": 0.55
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.22,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.26,
+          "heightScale": 1.16
+        },
+        "btn_lb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.08,
+          "heightScale": 0.88
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.86
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.88
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_b": {
+          "widthScale": 1.16,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.04,
+          "heightScale": 0.9
+        },
+        "btn_y": {
+          "heightScale": 0.88
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "BioShock Infinite: Legacy Edition",
@@ -11695,6 +11818,127 @@
           "id": "custom_4"
         }
       ]
+    },
+    {
+      "title": "Persona 5 Royal",
+      "keys": [
+        "9nzdhxl9sjj8",
+        "persona_5_royal",
+        "persona-5-royal"
+      ],
+      "source": "genre_auto",
+      "genre": "RPG",
+      "basePreset": "COMPACT",
+      "productId": "9NZDHXL9SJJ8",
+      "offsets": {
+        "left_stick": [
+          0.0,
+          -0.01
+        ],
+        "dpad": [
+          0.01,
+          -0.02
+        ],
+        "right_stick": [
+          -0.07,
+          0.01
+        ],
+        "btn_lt": [
+          0.0,
+          0.31
+        ],
+        "btn_lb": [
+          0.04,
+          0.31
+        ],
+        "btn_l3": [
+          0.04,
+          0.44
+        ],
+        "btn_rt": [
+          0.0,
+          0.24
+        ],
+        "btn_rb": [
+          -0.04,
+          0.24
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          0.0,
+          -0.04
+        ],
+        "btn_x": [
+          -0.03,
+          -0.08
+        ],
+        "btn_y": [
+          -0.05,
+          -0.15
+        ],
+        "btn_b": [
+          -0.01,
+          -0.13
+        ]
+      },
+      "scales": {
+        "left_stick": 0.96,
+        "right_stick": 0.94,
+        "dpad": 0.96,
+        "btn_l3": 0.84,
+        "btn_r3": 0.84,
+        "btn_a": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.92,
+        "btn_l3": 0.6,
+        "btn_r3": 0.6
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_rt": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.16,
+          "heightScale": 0.88
+        },
+        "btn_rb": {
+          "widthScale": 1.16,
+          "heightScale": 0.88
+        },
+        "btn_l3": {
+          "heightScale": 0.82
+        },
+        "btn_r3": {
+          "heightScale": 0.82
+        },
+        "btn_a": {
+          "widthScale": 1.16,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.14,
+          "heightScale": 0.92
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "widthScale": 1.04,
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "PGA TOUR 2K25",
