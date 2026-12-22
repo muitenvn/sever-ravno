@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T11:00:55Z",
+  "updatedAt": "2026-12-22T10:37:57Z",
   "sources": [
     "Better xCloud (MIT)",
     "Gemini API / GitHub Models",
     "Microsoft Game Pass Catalog"
   ],
   "stats": {
-    "total": 197,
+    "total": 198,
     "community": 0,
     "ai": 0,
-    "genreAuto": 197
+    "genreAuto": 198
   },
   "games": [
     {
@@ -17657,6 +17657,128 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Tomb Raider: Definitive Edition",
+      "keys": [
+        "bqxts0sx4w0n",
+        "tomb_raider_definitive_edition",
+        "tomb-raider-definitive-edition"
+      ],
+      "source": "genre_auto",
+      "genre": "ACTION_ADVENTURE",
+      "basePreset": "STANDARD",
+      "productId": "BQXTS0SX4W0N",
+      "offsets": {
+        "left_stick": [
+          0.01,
+          -0.03
+        ],
+        "dpad": [
+          0.02,
+          0.02
+        ],
+        "right_stick": [
+          -0.06,
+          -0.02
+        ],
+        "btn_lt": [
+          0.01,
+          0.07
+        ],
+        "btn_lb": [
+          0.06,
+          0.07
+        ],
+        "btn_l3": [
+          0.01,
+          0.41
+        ],
+        "btn_rt": [
+          -0.01,
+          0.23
+        ],
+        "btn_rb": [
+          -0.05,
+          0.22
+        ],
+        "btn_r3": [
+          -0.05,
+          0.4
+        ],
+        "btn_a": [
+          -0.03,
+          -0.04
+        ],
+        "btn_b": [
+          -0.01,
+          -0.1
+        ],
+        "btn_x": [
+          -0.02,
+          -0.16
+        ],
+        "btn_y": [
+          0.02,
+          -0.18
+        ]
+      },
+      "scales": {
+        "left_stick": 1.04,
+        "dpad": 0.84,
+        "btn_rt": 1.04,
+        "btn_l3": 0.86,
+        "btn_r3": 0.9,
+        "btn_b": 1.04,
+        "btn_y": 0.96
+      },
+      "opacities": {
+        "dpad": 0.7,
+        "btn_l3": 0.75,
+        "btn_r3": 0.85
+      },
+      "behaviors": {
+        "btn_lt": {
+          "widthScale": 1.2,
+          "heightScale": 1.12
+        },
+        "btn_rt": {
+          "widthScale": 1.18,
+          "heightScale": 0.92
+        },
+        "btn_lb": {
+          "widthScale": 1.06,
+          "heightScale": 0.9
+        },
+        "btn_rb": {
+          "widthScale": 1.12,
+          "heightScale": 0.94
+        },
+        "btn_l3": {
+          "widthScale": 1.04,
+          "heightScale": 0.84
+        },
+        "btn_r3": {
+          "widthScale": 1.06,
+          "heightScale": 0.86
+        },
+        "btn_a": {
+          "widthScale": 1.14,
+          "heightScale": 0.94
+        },
+        "btn_b": {
+          "widthScale": 1.18,
+          "heightScale": 0.94
+        },
+        "btn_x": {
+          "widthScale": 1.08,
+          "heightScale": 0.92
+        },
+        "btn_y": {
+          "heightScale": 0.9
+        }
+      },
+      "abxySplit": true
     },
     {
       "title": "Totally Accurate Battle Simulator",
